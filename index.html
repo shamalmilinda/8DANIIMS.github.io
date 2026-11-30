@@ -1,649 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070d1d">
+<title>Christmas After Dark · 8D ANIIMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap"><style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;color:#fff9ee;background:#070d1d}
+.scene{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:5rem 1rem;background:radial-gradient(ellipse at 73% 26%,#243657,transparent 58%),linear-gradient(#080d20,#122039 75%,#080e1c)}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.scene::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,#070d20ad 0%,#070d2044 48%,transparent 74%),linear-gradient(0deg,#05091499,transparent 32%)}
+.brand{position:absolute;top:clamp(1.25rem,4vw,3rem);left:clamp(1.25rem,5vw,4.5rem);font-size:.8rem;font-weight:750;letter-spacing:.24em}
+.brand span{color:#f7d99b}
+.center{position:relative;width:min(100%,56rem);display:grid;justify-items:center;text-align:center}
+.title{position:absolute;bottom:calc(100% + clamp(1.25rem,4vh,3rem));width:100%;margin:0;font:400 clamp(2.75rem,8vw,7.75rem)/.9 Georgia,serif;letter-spacing:-.065em;text-shadow:0 5px 25px #0009}
+#intro,#greeting{font:400 clamp(2.8rem,9vw,8rem)/1.12 "Great Vibes","Segoe Script","Brush Script MT",cursive;letter-spacing:0;color:#ffe4ac;text-shadow:0 0 26px #edab5666,0 4px 20px #000} @media(max-height:500px){#intro,#greeting{font-size:clamp(2rem,10vh,4.5rem)}} .title em{display:block;font-weight:400;color:#f5d79b}
+button{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:56px;padding:.85rem 1.45rem;border:1px solid #ffe4b2;border-radius:100px;background:#f6d89d;color:#181424;font:750 .9rem system-ui,sans-serif;cursor:pointer;box-shadow:0 0 38px #f7c46c42;transition:background .2s,box-shadow .2s}
+button:hover{background:#ffebc9;box-shadow:0 0 48px #f7c46c70}
+button:focus-visible{outline:2px solid white;outline-offset:5px}
+button span{font-size:1.15rem}
+.actions{position:absolute;top:calc(100% + 1rem)} .visit{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1.15rem;border:1px solid #f5d79b88;border-radius:100px;background:#0c1428e6;color:#fff0cf;font-size:.87rem;font-weight:650;text-decoration:none} .visit:hover{background:#25324a} .visit:focus-visible{outline:2px solid #fff;outline-offset:4px} .title [hidden],.actions[hidden]{display:none}
+@media(max-height:500px){.title{font-size:clamp(2rem,8vh,3.2rem);bottom:calc(100% + .85rem)}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+.copyright{position:absolute;inset:auto 1rem max(1rem,env(safe-area-inset-bottom));margin:0;text-align:center;color:#e0e5f1;font-size:.75rem;text-shadow:0 1px 6px #000}
+#intro:not([hidden]){display:grid;justify-items:center;line-height:.97}
+.intro-first,.intro-second{display:block;white-space:nowrap;padding-inline:.22em}
+.intro-second{font-size:.91em;margin-top:.08em}
+.title:has(#intro:not([hidden])){bottom:calc(100% + clamp(1rem,3.5svh,2.5rem))}
+@media(max-height:500px){.title:has(#intro:not([hidden])){bottom:calc(100% + .75rem)}}
 
-  <head>
+body{background:#07091b;font-family:"arial",system-ui,sans-serif}
+.scene{background:radial-gradient(ellipse at 50% 75%,#211c43,transparent 58%),linear-gradient(#07091b,#10152e)}
+.aurora{position:absolute;inset:-24% -12% 25%;z-index:-3;pointer-events:none;opacity:.64;background:radial-gradient(ellipse at 34% 47%,#41e1b65e,transparent 47%),radial-gradient(ellipse at 72% 42%,#7970f170,transparent 47%);transform:rotate(-13deg);transition:opacity .7s,transform .7s}
+.lights-on .aurora{opacity:1;transform:rotate(-8deg) scale(1.12)}
+.scene::after{background:radial-gradient(ellipse at center,#07091b88,transparent 63%),linear-gradient(0deg,#060817ae,transparent 29%)}
+.brand{color:#d9e9f4}.brand span{color:#78f4d1}
+#intro:not([hidden]){font-family:Arial,sans-serif;font-size:clamp(2.6rem,10vw,8rem);line-height:.91;font-weight:700;letter-spacing:-.085em;color:#f4f8ff;text-shadow:0 0 44px #8ac9ff44}
+.intro-second{font-size:.58em;letter-spacing:.18em;text-transform:uppercase;color:#9bf6dd;margin-top:.31em;padding-left:.4em}
+#greeting{color:#eafff8;text-shadow:0 0 34px #5cf5c677,0 4px 20px #000}
+button{background:#a1f6df;border-color:#c5ffef;color:#09251f;box-shadow:0 0 42px #62ebc74d}
+button:hover{background:#d2fff1;box-shadow:0 0 50px #62ebc780}
+.visit{border-color:#acecda88;color:#d3fff3}
+@media(max-height:500px){#intro:not([hidden]){font-size:clamp(1.9rem,10vh,3.6rem)}}
+@media(prefers-reduced-motion:reduce){.aurora{transition:none}}
 
-    <meta charset="utf-8">
-    <meta name="author" content="templatemo">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
-
-    <title>8D ANIIMS</title>
-	  <link rel="icon" href="assets/images/author.jpg" type="image/gif/png/jpg">
-
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" href="assets/css/fontawesome.css">
-    <link rel="stylesheet" href="assets/css/templatemo-liberty-market.css">
-    <link rel="stylesheet" href="assets/css/owl.css">
-    <link rel="stylesheet" href="assets/css/animate.css">
-    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
-    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
-
-  </head>
-
+@media(prefers-reduced-motion:no-preference){
+  .brand{animation:reveal .65s ease-out both}
+  #intro:not([hidden]) .intro-first{animation:reveal .65s .08s ease-out both}
+  #intro:not([hidden]) .intro-second{animation:reveal .65s .21s ease-out both}
+  .center button{animation:reveal .65s .35s ease-out both}
+  #greeting:not([hidden]){display:inline-block;animation:greeting-in .7s cubic-bezier(.2,.75,.25,1) both}
+  .actions:not([hidden]){animation:reveal .45s .24s ease-out both}
+  .aurora{animation:aurora-drift 14s ease-in-out infinite alternate}
+}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes greeting-in{from{opacity:0;transform:translateY(10px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes aurora-drift{from{background-position:0 50%}to{background-position:100% 50%}}
+.aurora{background-size:135% 110%}
+</style>
+</head>
 <body>
-
-  <!-- ***** Preloader Start ***** -->
-  <div id="js-preloader" class="js-preloader">
-    <div class="preloader-inner">
-      <span class="dot"></span>
-      <div class="dots">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </div>
+<main class="scene">
+  <div class="aurora" aria-hidden="true"></div><canvas aria-hidden="true"></canvas>
+  <div class="brand"><span>8D</span> ANIIMS</div>
+  <div class="center">
+    <h1 class="title" aria-live="polite"><span id="intro"><span class="intro-first"></span><span class="intro-second"></span></span><span id="greeting" hidden>Merry Christmas</span></h1>
+    <button type="button" aria-pressed="false">LIGHT ON</button>
+    <div class="actions" hidden><a class="visit" href="main.html">Visit website</a></div>
   </div>
-  <!-- ***** Preloader End ***** -->
+  <footer class="copyright">&copy; 2026 8D ANIIMS. All rights reserved.</footer>
+</main>
+<script>
+const canvas = document.querySelector("canvas");
+const ctx = canvas.getContext("2d");
+const button = document.querySelector("button");
+const intro = document.querySelector('#intro');
+const greeting = document.querySelector('#greeting');
+const actions = document.querySelector('.actions');
+const motion = matchMedia("(prefers-reduced-motion: reduce)");
+let width, height, lit = false, frame, litAt = 0;
+const stars = Array.from({length: 180}, () => [Math.random(), Math.random(), Math.random()]);
+const snow = Array.from({length: 75}, () => [Math.random(), Math.random(), Math.random()]);
+const lights = Array.from({length: 62}, () => [Math.random(), Math.random(), Math.random()]).sort((a, b) => b[1] - a[1]);
 
-  <!-- ***** Header Area Start ***** -->
-  <header class="header-area header-sticky">
-    <div class="container">
-        <div class="row">
-            <div class="col-12">
-                <nav class="main-nav">
-                    <!-- ***** Logo Start ***** -->
-                    <a href="index.html" class="logo">
-                        <img src="assets/images/logo.png" alt="">
-                    </a>
-                    <!-- ***** Logo End ***** -->
-                    <!-- ***** Menu Start ***** -->
-                    <ul class="nav">
-                        <li><a href="index.html"  class="active">Home</a></li>
-                        <li><a href="author.html">8D AUDIO Album Download</a></li>
-                        <li><a href="Usage Policy.html">Usage Policy</a></li>
-						<li><a href="what is 8d audio.html">What is 8D AUDIO</a></li>
-						<li><a href="https://shamalmilinda.github.io/ANIIMS-FAMILY/">ANIIMS Family</a></li>
-                    </ul>   
-                    <a class='menu-trigger'>
-                        <span>Menu</span>
-                    </a>
-                    <!-- ***** Menu End ***** -->
-                </nav>
-            </div>
-        </div>
-    </div>
-  </header>
-  <!-- ***** Header Area End ***** -->
+function glow(x, y, radius, color) {
+  const gradient = ctx.createRadialGradient(x, y, 0, x, y, radius);
+  gradient.addColorStop(0, color);
+  gradient.addColorStop(1, "transparent");
+  ctx.fillStyle = gradient;
+  ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+}
 
-    <!-- ***** Main Banner up Area Start ***** -->
-    <!--<div class="main-banner">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6 align-self-center">
-            <div class="header-text">
-              <h6>ANIIMS FAMILY,</h6>
-              <h2>ALL MY FRIENDS!</h2>
-              <h6>HAPPY NEW YEAR ...!</h6>
-              <font color="#FF957E" size="4">☠ WARNING!.. use "<u>headphone</u> 🎧" or "<u>handfree</u> 🎧".</font>
-              <p><font color="#FF957E" size="4">⦿ 8D ANIIMS - ANIIMS STUDIO - VISUAL ANIIMS - AI ANIIMS - ARCHI ANIIMS.</font></p>
-              <div class="buttons">
-                <div class="main-button">
-                  <a href="author.html" target="_blank">Download our all 8D Audios</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        
-          <div class="col-lg-5 offset-lg-1">
-            <div class="owl-banner owl-carousel">
-              <div class="item">
-                <img src="assets/images/HAPPY NEW YEAR 2026 POST.jpg" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>-->
-    <!-- ***** Main Banner up Area End ***** -->
+function dot(x, y, radius, color) {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.arc(x, y, radius, 0, Math.PI * 2);
+  ctx.fill();
+}
 
-  <!-- ***** Main Banner Area Start ***** -->
-  <div class="main-banner">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 align-self-center">
-          <div class="header-text">
-            <h6>Welcome,</h6>
-            <h2>8D AUDIO OFFICIAL SITE</h2>
-            <p>Hey guys, My name is Don Shamal Milinda Punchihewa. Welcome here you will mostly find "Rock, Funk, Phonk, Trap, Chill Trap, Complextro, Future House, Liquid Drum & Bass, Euphoric Hardstyle" and sometimes other genres in between. I am a lover of 8D Music, so I created this channel to share with you my favorite remixes of popular songs.
+function pine(x, base, size, color) {
+  ctx.fillStyle = color;
+  ctx.fillRect(x - size * .019, base - size * .13, size * .038, size * .13);
+  for (let tier = 5; tier >= 0; tier--) {
+    const top = base - size + tier * size * .12;
+    const spread = size * (.10 + tier * .029);
+    ctx.beginPath();
+    ctx.moveTo(x, top);
+    ctx.quadraticCurveTo(x + spread * .36, top + size * .20, x + spread, top + size * .30);
+    ctx.quadraticCurveTo(x, top + size * .34, x - spread, top + size * .30);
+    ctx.quadraticCurveTo(x - spread * .36, top + size * .20, x, top);
+    ctx.fill();
+  }
+}
 
-songs will be in 8D audio, slowed, reverb or normal.</p>
-            <div class="buttons">
-              <div class="border-button">
-                <a href="http://tiktok.com/@8d_aniims">TikTok</a>
-              </div>
-              <div class="main-button">
-                <a href="https://www.youtube.com/channel/UCBcRB10kwgeylmWTBaP56dg" target="_blank">Youtube</a>
-              </div>
-            </div>
-          </div>
-        </div>
-		  
-        <div class="col-lg-5 offset-lg-1">
-          <div class="owl-banner owl-carousel">
-            <div class="item">
-              <img src="assets/images/poto-272.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-271.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-277.jpg" alt="">
-            </div>
-             <div class="item">
-              <img src="assets/images/poto-275.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-276.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-270.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-269.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-268.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-267.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/poto-266.jpg" alt="">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- ***** Main Banner Area End ***** -->
+function draw(time) {
+  const seconds = time / 1000;
+  ctx.clearRect(0, 0, width, height);
+  for (const [x, y, s] of stars) {
+    dot(x * width, y * height * .81, .35 + s ** 4, "rgba(231,240,255," + (.19 + s * (.36 + .13 * Math.sin(seconds * (1 + x) + y * 40))) + ")");
+  }
 
-<!--***** Main Banner_1 Area Start *****-->
- <!--<div class="main-banner">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 align-self-center">
-          <div class="header-text">
-            <h6>8D ANIIMS x ANIIMS STUDIO,</h6>
-            <h2>VIBE WEEK DJ PARTY!</h2>
-            <h6>WITH 0.5.3 8D VERSION...</h6>
-            <font color="#FF957E" size="4">☠ WARNING!.. use "<u>headphone</u> 🎧" or "<u>handfree</u> 🎧".</font>
-            <p>⦿ SPACIAL PERFORMER - Richie Rozel | Eyamad | Sanxez | Nox | L2O | Iilo</p>
-            <div class="buttons">
-              <div class="main-button">
-                <a href="https://shamalmilinda.github.io/8DANIIMS.github.io/author.html" target="_blank">Watch Now</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      
-        <div class="col-lg-5 offset-lg-1">
-          <div class="owl-banner owl-carousel">
-            <div class="item">
-              <img src="assets/images/VIBE WEEK POST.jpg" alt="">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>-->
-  <!--***** Main Banner_1 Area End ***** -->
+  const moonX = width * .83;
+  const moonY = height * .19;
+  const moon = Math.min(width * .07, height * .055, 44);
+  glow(moonX, moonY, moon * 3.5, "#afc8fd49");
+  dot(moonX, moonY, moon, "#e6eeff");
+  for (const [x, y, s] of stars.slice(0, 23)) {
+    const angle = x * Math.PI * 2;
+    const distance = Math.sqrt(y) * moon * .78;
+    glow(moonX + Math.cos(angle) * distance, moonY + Math.sin(angle) * distance, 2 + s * moon * .19, "#a4b6d449");
+  }
 
- <!-- ***** Main Banner_5 Area Start ***** -->
-  <!--<div class="main-banner">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 align-self-center">
-          <div class="header-text">
-            <h6>8D ANIIMS,</h6>
-            <h2>COMING SOON..!</h2>
-            <h6>8D ANIIMS x ANIIMS STUDIO Extended Mix</h6>
-            <font color="#FF957E" size="4">⦿ TUNED BY ANIIMS STUDIO ⦿</font>
-            <p></p>
-            <div class="buttons">
-              <div class="main-button">
-                <a href="day down_1.html" target="_blank">Watch Now</a>
-              </div>
-              </div>
-          </div>
-        </div>
-      
-        <div class="col-lg-5 offset-lg-1">
-          <div class="owl-banner owl-carousel">
-            <div class="item">
-              <img src="assets/images/poto-275.jpg" alt="">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>-->
-   <!--***** Main Banner_5 Area End ***** -->
+  for (let layer = 0; layer < 3; layer++) {
+    const base = height * (.84 + layer * .068);
+    ctx.fillStyle = ["#222644", "#151a35", "#0a1024"][layer];
+    ctx.beginPath();
+    ctx.moveTo(0, base);
+    for (let x = 0; x <= width + 24; x += 24) {
+      const slope = Math.sin(x / width * 10 + layer) * height * .038;
+      ctx.lineTo(x, base + slope);
+    }
+    ctx.lineTo(width, height);
+    ctx.lineTo(0, height);
+    ctx.fill();
+    stars.slice(layer * 24, layer * 24 + 24).forEach(([x, y]) => {
+      const ground = base + Math.sin(x * 10 + layer) * height * .038;
+      pine(x * width, ground + 8, height * (.045 + y * .16), ["#182b43", "#102137", "#0a1728"][layer]);
+    });
+  }
 
-  <!-- ***** Main Banner_5 Area Start ***** -->
-  <!--<div class="main-banner">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 align-self-center">
-          <div class="header-text">
-            <h6>8D ANIIMS,</h6>
-            <h2>COMING SOON..!</h2>
-            <h6>8D ANIIMS x ANIIMS STUDIO PRODUCTIONS - 2026</h6>
-            <font color="#FF957E" size="4">⦿ TUNED BY ANIIMS STUDIO ⦿</font>
-            <p></p>
-            <div class="buttons">
-              <div class="main-button">-->
-                <!--<a href="day down_1.html" target="_blank">Watch Now</a>-->
-              <!--</div>
-              </div>
-          </div>
-        </div>
-      
-        <div class="col-lg-5 offset-lg-1">
-          <div class="owl-banner owl-carousel">
-            <div class="item">
-              <img src="assets/images/4 cele.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/11.11.jpg" alt="">
-            </div>7                 
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>-->
-   <!--***** Main Banner_5 Area End ***** -->
+  const treeX = width * (width < 600 ? .78 : .81);
+  const treeBase = height * .94;
+  const treeSize = Math.min(height * .44, width * .85);
+  if (lit) glow(treeX, treeBase - treeSize * .42, treeSize * .72, "#e5a34134");
+  pine(treeX, treeBase, treeSize, "#0a1e29");
 
-   
+  if (lit) {
+    const progress = motion.matches ? 1 : Math.max(0, Math.min(1, (time - litAt) / 1150));
+    for (const [x, y, s] of lights.slice(0, Math.ceil(progress * lights.length))) {
+      const depth = .19 + y * .72;
+      const bulbX = treeX + (x - .5) * depth * treeSize * .43;
+      const bulbY = treeBase - treeSize + depth * treeSize;
+      const radius = 4 + s * 3 + Math.sin(seconds * 1.7 + x * 20) * 1.5;
+      glow(bulbX, bulbY, radius, s > .83 ? "#ff8a7799" : "#ffd481aa");
+      dot(bulbX, bulbY, .7 + s * 1.2, s > .83 ? "#ffc2a6" : "#fff0af");
+    }
+    ctx.globalAlpha = Math.max(0, (progress - .72) / .28);
+    const starY = treeBase - treeSize;
+    glow(treeX, starY, 36, "#ffe3a9bb");
+    ctx.font = "24px Georgia";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "#fff4c9";
+    ctx.fillText("✦", treeX, starY);
+    ctx.globalAlpha = 1;
+  }
+  const snowOpacity = lit ? .6 : .38;
+  for (const [x, y, s] of snow) {
+    const depth = s < .55 ? .24 : s < .88 ? .58 : 1;
+    const fall = (y + seconds * (.012 + depth * .055)) % 1;
+    dot(x * width + Math.sin(seconds + y * 25) * (5 + depth * 22), fall * height, .3 + depth * 1.9, "rgba(240,246,255," + snowOpacity * (s * .7 + .3) + ")");
+  }
+}
 
-  <!-- ***** Main Banner_3 Area Start *****-->
-  <div class="main-banner">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 align-self-center">
-          <div class="header-text">
-            <h6>8D ANIIMS,</h6>
-            <h2>COMING SOON...</h2>
-            <h6>8.1 8D VERSION...</h6>
-            <font color="#FF957E" size="4">☠ WARNING!.. use "<u>headphone</u> 🎧" or "<u>handfree</u> 🎧".</font>
-            <p>⦿ TUNED BY ANIIMS STUDIO.</p>
-            <div class="buttons">
-              <div class="main-button">
-                <a href="author.html" target="_blank">Download our all 8D Audios</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      
-        <div class="col-lg-5 offset-lg-1">
-          <div class="owl-banner owl-carousel">
-            <div class="item">
-              <img src="assets/images/coming soon version.jpg" alt="">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- ***** Main Banner_3 Area End ***** -->
+function render(time) {
+  draw(motion.matches ? 0 : time);
+  if (!motion.matches) frame = requestAnimationFrame(render);
+}
 
-     
+function resize() {
+  const ratio = Math.min(devicePixelRatio || 1, 2);
+  width = canvas.clientWidth;
+  height = canvas.clientHeight;
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  draw(motion.matches ? 0 : performance.now());
+}
 
-  <!-- ***** Main Banner_2 Area Start ***** -->
-  <div class="main-banner">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 align-self-center">
-          <div class="header-text">
-            <h6>POWERED BY VISUAL ANIIMS,</h6>
-            <h2>Free 4k Wallpapers Download for phone.</h2>
-            <h6>3.6K+ Wallpapers & 51.8K+ Downloads...</h6>
-            <font color="#FF957E" size="4">DARK THUNDER / FRAME FOLIO / CRAZY BLACK ELITE / LIMINOX / INFINITY RENDER.</font>
-            <p></p>
-            <div class="buttons">
-              <div class="main-button">
-                <a href="link_1/Dark Thunder.html" target="_blank">Download</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      
-        <div class="col-lg-5 offset-lg-1">
-          <div class="owl-banner owl-carousel">
-            <div class="item">
-              <img src="assets/images/z1.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/z2.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/z3.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/z4.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/z5.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/z6.jpg" alt="">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- ***** Main Banner_2 Area End ***** -->
+button.addEventListener("click", () => {
+  lit = !lit;
+  litAt = performance.now();
+  document.querySelector(".scene").classList.toggle("lights-on", lit);
+  button.setAttribute("aria-pressed", String(lit));
+  intro.hidden = lit;
+  greeting.hidden = !lit;
+  actions.hidden = !lit;
+  if (motion.matches) draw(0);
+});
 
-  <!-- ***** Main Banner_7 Area Start ***** -->
-  <div class="main-banner">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-6 align-self-center">
-          <div class="header-text">
-            <h6>AI ANIIMS,</h6>
-            <h2>4k ANIME Wallpapers</h2>
-            <h6>⦿ 4k Resolution [3840×2160].</h6>
-            <h6>⦿ Aspect Ratio [16:9].</h6>
-            <h6>⦿ DESIGN BY : AI ANIIMS.</h6>
-            <h6>⦿ POWERED BY : VISUAL ANIIMS.</h6>
-            <font color="#FF957E" size="4">⦿ AI Images Designer.</font>
-            <p></p>
-            <div class="buttons">
-              <div class="main-button">
-                <a href="https://www.artstation.com/shamalmilinda7" target="_blank">Download</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      
-        <div class="col-lg-5 offset-lg-1">
-          <div class="owl-banner owl-carousel">
-            <div class="item">
-              <img src="assets/images/A1.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/A2.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/A3.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/A4.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/A5.jpg" alt="">
-            </div>
-            <div class="item">
-              <img src="assets/images/A6.jpg" alt="">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- ***** Main Banner_7 Area End ***** -->
-
-
-	
-	<div class="top-seller">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12">
-          <div class="section-heading">
-            <div class="line-dec"></div>
-            <h2><u>Founders of <em>ANIIMS FAMILY</em></u></h2>
-          </div>
-        </div>
-        <div class="col-lg-3 col-sm-6">
-          <div class="row">
-            <div class="col-lg-12">
-              <div class="item">
-                <h4></h4>
-                <img src="assets/images/shamal.jpg" alt="" style="max-width: 50px; max-height: 50px; border-radius: 50%;">
-                <h6>Don Shamal Milinda Punchihewa.<br><a href="#">Founder of 8D ANIIMS, ANIIMS STUDIO, VISUAL ANIIMS, AI ANIIMS, ANTIVISUAL ENGINE.</a></h6>
-              </div>
-            </div>
-            <div class="col-lg-12">
-              <div class="item">
-                <h4></h4>
-                <img src="assets/images/roshan.jpg" alt="" style="max-width: 50px; max-height: 50px; border-radius: 50%;">
-                <h6>Don Chandika Roshan Punchihewa.<br><a href="#">Founder of ARCHI ANIIMS.</a></h6>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  
-  <div class="categories-collections">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12">
-          <div class="categories">
-            <div class="row">
-              <div class="col-lg-12">
-                <div class="section-heading">
-                  <div class="line-dec"></div>
-                  <h2>Our <em>Other</em> social media.</h2>
-                </div>
-              </div>
-              <div class="col-lg-2 col-sm-6">
-                <div class="item">
-                  <div class="icon">
-                    <img src="assets/images/Facebook.jpg" alt="">
-                  </div>
-                  <h4>Facebook</h4>
-                  <div class="icon-button">
-                    <a href="https://www.facebook.com/profile.php?id=100092211406612&mibextid=ZbWKwL"><i class="fa fa-angle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 col-sm-6">
-                <div class="item">
-                  <div class="icon">
-                    <img src="assets/images/Instagram.jpg" alt="">
-                  </div>
-                  <h4>Instagram</h4>
-                  <div class="icon-button">
-                    <a href="https://instagram.com/8d_aniims?igshid=ZDdkNTZiNTM="><i class="fa fa-angle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 col-sm-6">
-                <div class="item">
-                  <div class="icon">
-                    <img src="assets/images/twitter.jpg" alt="">
-                  </div>
-                  <h4>twitter</h4>
-                  <div class="icon-button">
-                    <a href="https://twitter.com/8D_ANIIMS?t=2u9lEwOqeysHdHbQ-oKzqg&s=09"><i class="fa fa-angle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 col-sm-6">
-                <div class="item">
-                  <div class="icon">
-                    <img src="assets/images/TikTok.jpg" alt="">
-                  </div>
-                  <h4>TikTok</h4>
-                  <div class="icon-button">
-                    <a href="http://tiktok.com/@8d_aniims"><i class="fa fa-angle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 col-sm-6">
-                <div class="item">
-                  <div class="icon">
-                    <img src="assets/images/Zedge.png" alt="">
-                  </div>
-                  <h4>ZEDGE</h4>
-                  <div class="icon-button">
-                    <a href="link_1/Dark Thunder.html"><i class="fa fa-angle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-2 col-sm-6">
-                <div class="item">
-                  <div class="icon">
-                    <img src="assets/images/shutterstock.jpg" alt="">
-                  </div>
-                  <h4>Shutterstock</h4>
-                  <div class="icon-button">
-                    <a href="https://www.shutterstock.com/g/VISUAL+%20ANIIMS?_gl=1*1xti4gz*_ga*MjAyMzU5MzA5NC4xNjkzNzcyOTU4*_ga_5JRYE4Y8J9*MTcwNzA3Nzg5OS41OS4xLjE3MDcwNzc5MDEuNTguMC4w*_fplc*eXRqRTZYYkVoVGpzZiUyQlZIUE5NJTJGc2hUNnUzUUZONUNjeURJM0ZQa1NQYXl5RXhrOU1HN21CJTJGMlNEQlZKVkp1ZXE1YUp3MFZ1UFFHVlkxekhuc285Q1RyZWR4d2kwRVo5ZFo1Q1VhdEVYNnp0OUxnN1oxdktRd1JKb3FsaCUyQnclM0QlM0Q.&rid=404191823"><i class="fa fa-angle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-              </div>
-          </div>
-        </div>
-        <div class="col-lg-12">
-          <div class="collections">
-            <div class="row">
-              <div class="col-lg-12">
-                <div class="section-heading">
-                  <div class="line-dec"></div>
-                  <h2>Our <em>8D AUDIO</em> categories.</h2>
-                </div>
-              </div>
-              <div class="col-lg-12">
-                <div class="owl-collection owl-carousel">
-                  <div class="item">
-                    <img src="assets/images/p 2.jpg" alt="">
-                    <div class="down-content">
-                      <h4>COMPLEXTRO PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbiQUDSZfl3XTHkZimFogrgb">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <img src="assets/images/p 8.jpg" alt="">
-                    <div class="down-content">
-                      <h4>ROCK PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbg5gaUDgSlu79_4GfHW8Nmq">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <img src="assets/images/p 7.jpg" alt="">
-                    <div class="down-content">
-                      <h4>PHONK PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbi941MeEHPha3gDsQfHA8Z2">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <img src="assets/images/p 6.jpg" alt="">
-                    <div class="down-content">
-                      <h4>TRAP PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbjbohRSoKckks4jhme1sVBy">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <img src="assets/images/p 3.jpg" alt="">
-                    <div class="down-content">
-                      <h4>EUPHORIC HARDSTYLE PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbj0eiuJ81v6ItW156s64oWG">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <img src="assets/images/p 4.jpg" alt="">
-                    <div class="down-content">
-                      <h4>FUTURE HOUSE PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbhg58tCaq2Hg9KLHHc8coda">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="item">
-                    <img src="assets/images/p 1.jpg" alt="">
-                    <div class="down-content">
-                      <h4>CHILL TRAP PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbjjquk5N6VqJeiigQPaW0jC">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-					         <div class="item">
-                    <img src="assets/images/p 5.jpg" alt="">
-                    <div class="down-content">
-                      <h4>LIQUID DRUM & BASS PLAYLIST</h4>
-                      <span class="collection"><br><strong></strong></span>
-                      <span class="category"><br><strong></strong></span>
-                      <div class="main-button">
-                        <a href="https://www.youtube.com/playlist?list=PLfBtGJKhilbjo-oibbkyKYE1pAskHVYY6">Click to YOUTUBE Playlist</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div> 
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-	
-	
-	
-
-
-	
-  
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12">
-  <audio controls autoplay src="8D ANIIMS AUDIO_1.mp3" loop="true"></audio>
-          <p>Copyright © 2026 <a href="https://www.youtube.com/channel/UCBcRB10kwgeylmWTBaP56dg">8D ANIIMS</a>
-          &nbsp;&nbsp;
-          Powered by : ANIIMS STUDIO / AI ANIIMS / VISUAL ANIIMS /  ARCHI ANIIMS / ANTIVISUAL ENGINE </a></p>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-
-  <!-- Scripts -->
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
-
-  <script src="assets/js/isotope.min.js"></script>
-  <script src="assets/js/owl-carousel.js"></script>
-
-  <script src="assets/js/tabs.js"></script>
-  <script src="assets/js/popup.js"></script>
-  <script src="assets/js/custom.js"></script>
-
-  
-
-  </body>
+addEventListener("resize", resize);
+motion.addEventListener("change", () => {
+  cancelAnimationFrame(frame);
+  render(performance.now());
+});
+resize();
+render(performance.now());
+</script>
+</body>
 </html>
+
