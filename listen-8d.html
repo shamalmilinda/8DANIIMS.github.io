@@ -4,9 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#080813">
-    <title>8D Testing room</title>
-    <link rel="icon" href="images/author.jpg" type="image/gif/png/jpg">
-
+    <title>Listen in 8D · 8D ANIIMS</title>
     <style>
         :root {
             color-scheme: dark;
@@ -135,11 +133,13 @@
             letter-spacing: .24em;
         }
 
-        .release-credit h2 {
+        .release-credit h1 {
             margin: 0;
             font-size: clamp(1.7rem, 6vw, 4rem);
             line-height: 1.1;
         }
+
+        .release-credit h1 + p { margin: 8px 0 0; }
 
         .panel {
             width: min(100%, 465px);
@@ -159,7 +159,7 @@
 
         .step { margin-top: 24px; }
 
-        h1 {
+        .panel h1 {
             margin: 10px 0;
             font-size: clamp(1.5rem, 6vw, 2.35rem);
             line-height: 1.1;
@@ -183,7 +183,7 @@
             cursor: pointer;
         }
 
-        button:focus-visible {
+        button:focus-visible, .telegram-link:focus-visible {
             outline: 2px solid white;
             outline-offset: 5px;
         }
@@ -216,20 +216,26 @@
         .player {
             position: fixed;
             inset: auto 18px max(20px, env(safe-area-inset-bottom));
-            width: fit-content;
-            max-width: calc(100% - 36px);
+            width: min(calc(100% - 36px), 560px);
             margin: auto;
             text-align: center;
         }
 
+        .player-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(8px, 3vw, 18px);
+}
+
         #playback {
+            grid-column: 2;
             display: grid;
             place-content: center;
             justify-items: center;
             gap: 5px;
             width: 76px;
             height: 76px;
-            margin: auto;
             padding: 0;
             border: 1px solid #d8c6ffb0;
             border-radius: 50%;
@@ -257,6 +263,37 @@
             border-inline: 4px solid currentColor;
         }
 
+        .telegram-link {
+            justify-self: start;
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 8px clamp(6px, 2vw, 14px);
+            border: 1px solid #71ceff;
+            border-radius: 999px;
+            background: #122d46;
+            color: #dff6ff;
+            font-size: clamp(.71rem, 3vw, .88rem);
+            font-weight: 750;
+            text-decoration: none;
+        }
+
+        .telegram-link:hover { background: #204867; }
+
+        .request-notice {
+            width: min(100%, 380px);
+            margin: 0 auto 15px;
+            padding: 10px 14px;
+            border: 1px solid #9ecbff55;
+            border-radius: 14px;
+            background: #11172af5;
+            color: #e5ecff;
+            font-size: .86rem;
+            line-height: 1.45;
+        }
+
+        main:not([data-playing]) .request-notice { display: none; }
+
         .status {
             margin: 12px 0 0;
             color: #e0d4ff;
@@ -272,7 +309,6 @@
         }
     </style>
 </head>
-
 <body>
     <main id="experience">
         <div class="visual" aria-hidden="true">
@@ -284,7 +320,7 @@
 
         <section class="release-credit" aria-labelledby="release-version">
             <p>TUNED BY ANIIMS STUDIO</p>
-            <h2 id="release-version">8.1 8D VERSION BETA</h2>
+            <h1 id="release-version">8.1 8D VERSION BETA</h1>
             <p>8D AUDIO MAIN PUBLISHER 8D ANIIMS</p>
         </section>
 
@@ -304,10 +340,19 @@
         </section>
 
         <section class="player" id="player" aria-label="8D audio playback" hidden>
-            <button id="playback" type="button">
-                <span class="playback-icon" aria-hidden="true"></span>
-                <span id="playback-label">Play</span>
-            </button>
+            <p class="request-notice" id="request-notice" role="status" hidden>
+                Want your favorite song in 8D?<br> Send us the song name on Telegram.
+            </p>
+
+            <div class="player-actions">
+                <button id="playback" type="button">
+                    <span class="playback-icon" aria-hidden="true"></span>
+                    <span id="playback-label">Play</span>
+                </button>
+                <a class="telegram-link" href="https://t.me/Anims_For_8D"
+                   target="_blank" rel="noopener noreferrer">Send the name of your favourite song</a>
+            </div>
+
             <p class="status" id="status" role="status"></p>
         </section>
 
@@ -317,11 +362,6 @@
 
     <script>
         const steps = [
-            {
-                title: 'Welcome!',
-                description: '8.1 8D testing room.',
-                button: 'I am Ready'
-            },
             {
                 title: 'Connect your headphones',
                 description: 'Use comfortable stereo headphones or earbuds.',
@@ -353,6 +393,7 @@
         const player = document.querySelector('#player');
         const playback = document.querySelector('#playback');
         const playbackLabel = document.querySelector('#playback-label');
+        const requestNotice = document.querySelector('#request-notice');
         const status = document.querySelector('#status');
         const audio = document.querySelector('#release');
         const room = document.querySelector('#room');
@@ -378,6 +419,9 @@
         let roomFrame = 0;
         let pointerX = 0;
         let pointerY = 0;
+        let stepIndex = 0;
+        let stepTransition = false;
+        let requestNoticeShown = false;
 
         function followPointer(event) {
             if (motionPreference.matches || !experience.hasAttribute('data-ready')) return;
@@ -406,14 +450,10 @@
         document.addEventListener('pointerup', event => {
             if (event.pointerType !== 'mouse') centerRoom();
         }, { passive: true });
-
         document.addEventListener('pointercancel', centerRoom);
         document.documentElement.addEventListener('pointerleave', centerRoom);
         window.addEventListener('blur', centerRoom);
         motionPreference.addEventListener?.('change', centerRoom);
-
-        let stepIndex = 0;
-        let stepTransition = false;
 
         function showStep() {
             const step = steps[stepIndex];
@@ -428,7 +468,12 @@
             stepTransition = true;
             stepIndex += 1;
 
-            if (!motionPreference.matches && typeof setup.animate === 'function') {
+            try {
+                if (motionPreference.matches || typeof setup.animate !== 'function') {
+                    showStep();
+                    return;
+                }
+
                 const fadeOut = setup.animate([{ opacity: 1 }, { opacity: .25 }], {
                     duration: 130,
                     easing: 'ease-in',
@@ -445,12 +490,12 @@
 
                 fadeOut.cancel();
                 await fadeIn.finished;
-            } else {
+            } catch {
                 showStep();
+            } finally {
+                heading.focus({ preventScroll: true });
+                stepTransition = false;
             }
-
-            heading.focus({ preventScroll: true });
-            stepTransition = false;
         }
 
         async function playRelease() {
@@ -500,6 +545,15 @@
         audio.addEventListener('playing', () => {
             experience.setAttribute('data-playing', '');
             playbackLabel.textContent = 'Pause';
+
+            if (!requestNoticeShown) {
+                requestNoticeShown = true;
+                requestNotice.hidden = false;
+
+                setTimeout(() => {
+                    requestNotice.hidden = true;
+                }, 60000);
+            }
         });
 
         audio.addEventListener('pause', () => {
