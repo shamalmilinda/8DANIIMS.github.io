@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080813">
+    <title>8D Testing room</title>
+    <link rel="icon" href="images/author.jpg" type="image/gif/png/jpg">
+
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: system-ui, sans-serif;
+            background: #080813;
+            color: #f4efff;
+        }
+
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        [hidden] { display: none !important; }
+
+        main {
+            position: relative;
+            isolation: isolate;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+            min-height: 100svh;
+            padding: 24px;
+        }
+
+        main[data-ready] { touch-action: pinch-zoom; }
+
+        .visual {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            overflow: hidden;
+            pointer-events: none;
+            perspective: 900px;
+            background:
+                radial-gradient(ellipse at 16% 36%, #172448, transparent 52%),
+                radial-gradient(ellipse at 83% 66%, #371342, transparent 55%),
+                #080813;
+        }
+
+        main:not([data-ready]) .visual { filter: brightness(.35); }
+
+        .room {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            transform-style: preserve-3d;
+            transform: rotateX(var(--room-pitch, 0deg))
+                       rotateY(var(--room-yaw, 0deg));
+            transition: transform 170ms ease-out;
+        }
+
+        .room-floor {
+            position: absolute;
+            top: 48%;
+            width: 140%;
+            height: 85%;
+            transform-origin: center top;
+            transform: rotateX(66deg) translateZ(-60px);
+            background-image:
+                linear-gradient(#95aaff40 1px, transparent 1px),
+                linear-gradient(90deg, #b795ff36 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse at 50% 28%, #000, transparent 70%);
+            opacity: .6;
+        }
+
+        .waveform {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(35, minmax(0, 1fr));
+            align-items: center;
+            gap: clamp(2px, .75vw, 10px);
+            width: min(88vw, 1040px);
+            height: min(34svh, 310px);
+            color: #7fbfff;
+            transform: translateZ(70px);
+            filter: drop-shadow(0 0 14px #9475ff66);
+        }
+
+        .waveform::before {
+            content: "";
+            position: absolute;
+            inset: 50% 0 auto;
+            height: 1px;
+            background: linear-gradient(
+                90deg, transparent, #a5c9ff80, #efadff80, transparent
+            );
+        }
+
+        .waveform span {
+            height: var(--peak);
+            border-radius: 999px;
+            background: linear-gradient(
+                transparent, currentColor 43%, #fff 50%, currentColor 57%, transparent
+            );
+            transform: scaleY(.42);
+            opacity: .65;
+        }
+
+        .waveform span:nth-child(n+19) { color: #e396ff; }
+
+        main[data-playing] .waveform span {
+            animation: stereo-sweep 3.4s var(--phase) ease-in-out infinite;
+        }
+
+        @keyframes stereo-sweep {
+            0%, 100% { transform: scaleY(.42); opacity: .55; }
+            22% { transform: scaleY(1.14); opacity: 1; }
+            42% { transform: scaleY(.53); opacity: .7; }
+            60% { transform: scaleY(.84); opacity: .92; }
+        }
+
+        .release-credit {
+            display: none;
+            position: fixed;
+            inset: max(20px, 13svh) 18px auto;
+            text-align: center;
+        }
+
+        main[data-playing] .release-credit { display: block; }
+
+        .release-credit p {
+            margin: 0 0 8px;
+            color: #d1baff;
+            font-size: clamp(.65rem, 2vw, .85rem);
+            font-weight: 750;
+            letter-spacing: .24em;
+        }
+
+        .release-credit h2 {
+            margin: 0;
+            font-size: clamp(1.7rem, 6vw, 4rem);
+            line-height: 1.1;
+        }
+
+        .panel {
+            width: min(100%, 465px);
+            padding: clamp(22px, 5vw, 38px);
+            border: 1px solid #b39aff40;
+            border-radius: 26px;
+            background: #131221f5;
+            box-shadow: 0 24px 70px #0008;
+        }
+
+        .brand, .step {
+            margin: 0;
+            color: #c5afff;
+            font-size: .82rem;
+            font-weight: 700;
+        }
+
+        .step { margin-top: 24px; }
+
+        h1 {
+            margin: 10px 0;
+            font-size: clamp(1.5rem, 6vw, 2.35rem);
+            line-height: 1.1;
+        }
+
+        .description {
+            margin: 0 0 25px;
+            color: #c3bdd6;
+            line-height: 1.65;
+        }
+
+        button {
+            min-height: 46px;
+            padding: 10px 18px;
+            border: 0;
+            border-radius: 12px;
+            background: #cbb6ff;
+            color: #140b27;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        button:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 5px;
+        }
+
+        #confirm {
+            width: 100%;
+            transition: transform 160ms ease, box-shadow 180ms ease, filter 180ms ease;
+        }
+
+        #confirm:active {
+            transform: scale(.975);
+            filter: brightness(1.12);
+            box-shadow: 0 0 28px #b392ff66;
+        }
+
+        #confirm.launch {
+            min-height: 54px;
+            border-radius: 999px;
+            background: linear-gradient(100deg, #d5adff, #9ce5ff);
+        }
+
+        #confirm.launch::before {
+            content: "";
+            display: inline-block;
+            margin-right: 9px;
+            border-block: 6px solid transparent;
+            border-left: 9px solid currentColor;
+        }
+
+        .player {
+            position: fixed;
+            inset: auto 18px max(20px, env(safe-area-inset-bottom));
+            width: fit-content;
+            max-width: calc(100% - 36px);
+            margin: auto;
+            text-align: center;
+        }
+
+        #playback {
+            display: grid;
+            place-content: center;
+            justify-items: center;
+            gap: 5px;
+            width: 76px;
+            height: 76px;
+            margin: auto;
+            padding: 0;
+            border: 1px solid #d8c6ffb0;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 24%, #56438d, #171127 72%);
+            color: white;
+            box-shadow: 0 0 0 5px #b795ff29, 0 0 32px #9a75ff66;
+            font-size: .75rem;
+        }
+
+        #playback[aria-busy="true"] { cursor: wait; }
+
+        .playback-icon {
+            width: 0;
+            height: 0;
+            margin-left: 3px;
+            border-block: 8px solid transparent;
+            border-left: 12px solid currentColor;
+        }
+
+        main[data-playing] .playback-icon {
+            width: 12px;
+            height: 16px;
+            margin: 0;
+            border: 0;
+            border-inline: 4px solid currentColor;
+        }
+
+        .status {
+            margin: 12px 0 0;
+            color: #e0d4ff;
+            text-shadow: 0 1px 6px #000;
+        }
+
+        .status:empty { display: none; }
+
+        @media (prefers-reduced-motion: reduce) {
+            main[data-playing] .waveform span { animation: none; }
+            .room, .waveform, #confirm:active { transform: none; }
+            .room, #confirm { transition: none; }
+        }
+    </style>
+</head>
+
+<body>
+    <main id="experience">
+        <div class="visual" aria-hidden="true">
+            <div class="room" id="room">
+                <div class="room-floor"></div>
+                <div class="waveform" id="waveform"></div>
+            </div>
+        </div>
+
+        <section class="release-credit" aria-labelledby="release-version">
+            <p>TUNED BY ANIIMS STUDIO</p>
+            <h2 id="release-version">8.1 8D VERSION BETA</h2>
+            <p>8D AUDIO MAIN PUBLISHER 8D ANIIMS</p>
+        </section>
+
+        <section class="panel" id="setup" aria-labelledby="step-heading">
+            <p class="brand">8D ANIIMS</p>
+            <p class="step" id="step-number">Step 1 of 4</p>
+            <h1 id="step-heading" tabindex="-1">Connect your headphones</h1>
+            <p class="description" id="step-description">
+                Use comfortable stereo headphones or earbuds.
+            </p>
+            <button id="confirm" type="button" hidden>
+                I’ve connected my headphones
+            </button>
+            <noscript>
+                <p>Enable JavaScript to complete the listening steps and play the release.</p>
+            </noscript>
+        </section>
+
+        <section class="player" id="player" aria-label="8D audio playback" hidden>
+            <button id="playback" type="button">
+                <span class="playback-icon" aria-hidden="true"></span>
+                <span id="playback-label">Play</span>
+            </button>
+            <p class="status" id="status" role="status"></p>
+        </section>
+
+        <!-- Change data-track to your audio filename or relative path. -->
+        <audio id="release" data-track="release-8d.mp3" preload="none"></audio>
+    </main>
+
+    <script>
+        const steps = [
+            {
+                title: 'Welcome!',
+                description: '8.1 8D testing room.',
+                button: 'I am Ready'
+            },
+            {
+                title: 'Connect your headphones',
+                description: 'Use comfortable stereo headphones or earbuds.',
+                button: 'I’ve connected my headphones'
+            },
+            {
+                title: 'Check your audio settings',
+                description: 'Make sure mono audio is off so you can hear both stereo channels.',
+                button: 'Stereo is ready'
+            },
+            {
+                title: 'Set a comfortable volume',
+                description: 'Start with low device volume and avoid prolonged loud listening.',
+                button: 'My volume is set'
+            },
+            {
+                title: 'Discover your favorite tracks',
+                description: 'You’re about to hear this 8D ANIIMS release.',
+                button: 'Play release'
+            }
+        ];
+
+        const experience = document.querySelector('#experience');
+        const setup = document.querySelector('#setup');
+        const stepNumber = document.querySelector('#step-number');
+        const heading = document.querySelector('#step-heading');
+        const description = document.querySelector('#step-description');
+        const confirm = document.querySelector('#confirm');
+        const player = document.querySelector('#player');
+        const playback = document.querySelector('#playback');
+        const playbackLabel = document.querySelector('#playback-label');
+        const status = document.querySelector('#status');
+        const audio = document.querySelector('#release');
+        const room = document.querySelector('#room');
+        const waveform = document.querySelector('#waveform');
+        const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+
+        const waveformBars = document.createDocumentFragment();
+        const barCount = 35;
+
+        for (let index = 0; index < barCount; index += 1) {
+            const bar = document.createElement('span');
+            const position = index / (barCount - 1);
+            const envelope = Math.sin(position * Math.PI);
+            const variation = .4 + .6 * Math.abs(Math.sin(index * 1.85));
+
+            bar.style.setProperty('--peak', (10 + 78 * envelope * variation) + '%');
+            bar.style.setProperty('--phase', (-3.4 + 3.4 * position) + 's');
+            waveformBars.append(bar);
+        }
+
+        waveform.append(waveformBars);
+
+        let roomFrame = 0;
+        let pointerX = 0;
+        let pointerY = 0;
+
+        function followPointer(event) {
+            if (motionPreference.matches || !experience.hasAttribute('data-ready')) return;
+
+            pointerX = (event.clientX / window.innerWidth - .5) * 2;
+            pointerY = (event.clientY / window.innerHeight - .5) * 2;
+
+            if (roomFrame) return;
+
+            roomFrame = requestAnimationFrame(() => {
+                roomFrame = 0;
+                room.style.setProperty('--room-yaw', (pointerX * 13) + 'deg');
+                room.style.setProperty('--room-pitch', (-pointerY * 9) + 'deg');
+            });
+        }
+
+        function centerRoom() {
+            cancelAnimationFrame(roomFrame);
+            roomFrame = 0;
+            room.style.removeProperty('--room-yaw');
+            room.style.removeProperty('--room-pitch');
+        }
+
+        document.addEventListener('pointermove', followPointer, { passive: true });
+        document.addEventListener('pointerdown', followPointer, { passive: true });
+        document.addEventListener('pointerup', event => {
+            if (event.pointerType !== 'mouse') centerRoom();
+        }, { passive: true });
+
+        document.addEventListener('pointercancel', centerRoom);
+        document.documentElement.addEventListener('pointerleave', centerRoom);
+        window.addEventListener('blur', centerRoom);
+        motionPreference.addEventListener?.('change', centerRoom);
+
+        let stepIndex = 0;
+        let stepTransition = false;
+
+        function showStep() {
+            const step = steps[stepIndex];
+            stepNumber.textContent = 'Step ' + (stepIndex + 1) + ' of ' + steps.length;
+            heading.textContent = step.title;
+            description.textContent = step.description;
+            confirm.textContent = step.button;
+            confirm.classList.toggle('launch', stepIndex === steps.length - 1);
+        }
+
+        async function advanceStep() {
+            stepTransition = true;
+            stepIndex += 1;
+
+            if (!motionPreference.matches && typeof setup.animate === 'function') {
+                const fadeOut = setup.animate([{ opacity: 1 }, { opacity: .25 }], {
+                    duration: 130,
+                    easing: 'ease-in',
+                    fill: 'forwards'
+                });
+
+                await fadeOut.finished;
+                showStep();
+
+                const fadeIn = setup.animate([{ opacity: .25 }, { opacity: 1 }], {
+                    duration: 240,
+                    easing: 'ease-out'
+                });
+
+                fadeOut.cancel();
+                await fadeIn.finished;
+            } else {
+                showStep();
+            }
+
+            heading.focus({ preventScroll: true });
+            stepTransition = false;
+        }
+
+        async function playRelease() {
+            status.textContent = '';
+            playback.setAttribute('aria-busy', 'true');
+
+            try {
+                if (!audio.getAttribute('src') || audio.error) {
+                    audio.src = audio.dataset.track;
+                }
+
+                await audio.play();
+            } catch {
+                status.textContent = audio.error
+                    ? 'The release couldn’t load. Check the audio file and try again.'
+                    : 'Playback couldn’t start. Press Play to try again.';
+            } finally {
+                playback.removeAttribute('aria-busy');
+            }
+        }
+
+        confirm.addEventListener('click', () => {
+            if (stepTransition) return;
+
+            if (stepIndex < steps.length - 1) {
+                advanceStep();
+                return;
+            }
+
+            setup.hidden = true;
+            player.hidden = false;
+            experience.setAttribute('data-ready', '');
+            playback.focus();
+            playRelease();
+        });
+
+        playback.addEventListener('click', () => {
+            if (playback.hasAttribute('aria-busy')) return;
+
+            if (audio.paused || audio.ended) {
+                playRelease();
+            } else {
+                audio.pause();
+            }
+        });
+
+        audio.addEventListener('playing', () => {
+            experience.setAttribute('data-playing', '');
+            playbackLabel.textContent = 'Pause';
+        });
+
+        audio.addEventListener('pause', () => {
+            experience.removeAttribute('data-playing');
+            playbackLabel.textContent = 'Play';
+        });
+
+        audio.addEventListener('ended', () => {
+            experience.removeAttribute('data-playing');
+            playbackLabel.textContent = 'Replay';
+        });
+
+        audio.addEventListener('error', () => {
+            experience.removeAttribute('data-playing');
+            playbackLabel.textContent = 'Play';
+            status.textContent = 'The release couldn’t load. Check the audio file and try again.';
+        });
+
+        showStep();
+        confirm.hidden = false;
+    </script>
+</body>
+</html>
