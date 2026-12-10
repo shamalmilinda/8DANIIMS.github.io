@@ -1,475 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#090910">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070d1d">
+<title>8D ANIIMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap"><style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;color:#fff9ee;background:#070d1d}
+.scene{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:5rem 1rem;background:radial-gradient(ellipse at 73% 26%,#243657,transparent 58%),linear-gradient(#080d20,#122039 75%,#080e1c)}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.scene::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,#070d20ad 0%,#070d2044 48%,transparent 74%),linear-gradient(0deg,#05091499,transparent 32%)}
+.brand{position:absolute;top:clamp(1.25rem,4vw,3rem);left:clamp(1.25rem,5vw,4.5rem);font-size:.8rem;font-weight:750;letter-spacing:.24em}
+.brand span{color:#f7d99b}
+.center{position:relative;width:min(100%,56rem);display:grid;justify-items:center;text-align:center}
+.title{position:absolute;bottom:calc(100% + clamp(1.25rem,4vh,3rem));width:100%;margin:0;font:400 clamp(2.75rem,8vw,7.75rem)/.9 Georgia,serif;letter-spacing:-.065em;text-shadow:0 5px 25px #0009}
+#intro,#greeting{font:400 clamp(2.8rem,9vw,8rem)/1.12 "Great Vibes","Segoe Script","Brush Script MT",cursive;letter-spacing:0;color:#ffe4ac;text-shadow:0 0 26px #edab5666,0 4px 20px #000} @media(max-height:500px){#intro,#greeting{font-size:clamp(2rem,10vh,4.5rem)}} .title em{display:block;font-weight:400;color:#f5d79b}
+button{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:56px;padding:.85rem 1.45rem;border:1px solid #ffe4b2;border-radius:100px;background:#f6d89d;color:#181424;font:750 .9rem system-ui,sans-serif;cursor:pointer;box-shadow:0 0 38px #f7c46c42;transition:background .2s,box-shadow .2s}
+button:hover{background:#ffebc9;box-shadow:0 0 48px #f7c46c70}
+button:focus-visible{outline:2px solid white;outline-offset:5px}
+button span{font-size:1.15rem}
+.actions{position:absolute;top:calc(100% + 1rem)} .visit{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1.15rem;border:1px solid #f5d79b88;border-radius:100px;background:#0c1428e6;color:#fff0cf;font-size:.87rem;font-weight:650;text-decoration:none} .visit:hover{background:#25324a} .visit:focus-visible{outline:2px solid #fff;outline-offset:4px} .title [hidden],.actions[hidden]{display:none}
+@media(max-height:500px){.title{font-size:clamp(2rem,8vh,3.2rem);bottom:calc(100% + .85rem)}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+.copyright{position:absolute;inset:auto 1rem max(1rem,env(safe-area-inset-bottom));margin:0;text-align:center;color:#e0e5f1;font-size:.75rem;text-shadow:0 1px 6px #000}
+#intro:not([hidden]){display:grid;justify-items:center;line-height:.97}
+.intro-first,.intro-second{display:block;white-space:nowrap;padding-inline:.22em}
+.intro-second{font-size:.91em;margin-top:.08em}
+.title:has(#intro:not([hidden])){bottom:calc(100% + clamp(1rem,3.5svh,2.5rem))}
+@media(max-height:500px){.title:has(#intro:not([hidden])){bottom:calc(100% + .75rem)}}
 
-    <title>8D ANIIMS</title>
-    <link rel="icon" href="images/author.jpg" type="image/gif/png/jpg">
+body{background:#07091b;font-family:"arial",system-ui,sans-serif}
+.scene{background:radial-gradient(ellipse at 50% 75%,#211c43,transparent 58%),linear-gradient(#07091b,#10152e)}
+.aurora{position:absolute;inset:-24% -12% 25%;z-index:-3;pointer-events:none;opacity:.64;background:radial-gradient(ellipse at 34% 47%,#41e1b65e,transparent 47%),radial-gradient(ellipse at 72% 42%,#7970f170,transparent 47%);transform:rotate(-13deg);transition:opacity .7s,transform .7s}
+.lights-on .aurora{opacity:1;transform:rotate(-8deg) scale(1.12)}
+.scene::after{background:radial-gradient(ellipse at center,#07091b88,transparent 63%),linear-gradient(0deg,#060817ae,transparent 29%)}
+.brand{color:#d9e9f4}.brand span{color:#78f4d1}
+#intro:not([hidden]){font-family:Arial,sans-serif;font-size:clamp(2.6rem,10vw,8rem);line-height:.91;font-weight:700;letter-spacing:-.085em;color:#f4f8ff;text-shadow:0 0 44px #8ac9ff44}
+.intro-second{font-size:.58em;letter-spacing:.18em;text-transform:uppercase;color:#9bf6dd;margin-top:.31em;padding-left:.4em}
+#greeting{color:#eafff8;text-shadow:0 0 34px #5cf5c677,0 4px 20px #000}
+button{background:#a1f6df;border-color:#c5ffef;color:#09251f;box-shadow:0 0 42px #62ebc74d}
+button:hover{background:#d2fff1;box-shadow:0 0 50px #62ebc780}
+.visit{border-color:#acecda88;color:#d3fff3}
+@media(max-height:500px){#intro:not([hidden]){font-size:clamp(1.9rem,10vh,3.6rem)}}
+@media(prefers-reduced-motion:reduce){.aurora{transition:none}}
 
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+@media(prefers-reduced-motion:no-preference){
+  .brand{animation:reveal .65s ease-out both}
+  #intro:not([hidden]) .intro-first{animation:reveal .65s .08s ease-out both}
+  #intro:not([hidden]) .intro-second{animation:reveal .65s .21s ease-out both}
+  .center button{animation:reveal .65s .35s ease-out both}
+  #greeting:not([hidden]){display:inline-block;animation:greeting-in .7s cubic-bezier(.2,.75,.25,1) both}
+  .actions:not([hidden]){animation:reveal .45s .24s ease-out both}
+  .aurora{animation:aurora-drift 14s ease-in-out infinite alternate}
+}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes greeting-in{from{opacity:0;transform:translateY(10px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes aurora-drift{from{background-position:0 50%}to{background-position:100% 50%}}
+.aurora{background-size:135% 110%}
+</style>
 </head>
-
 <body>
-
-<!-- NAVIGATION -->
-
-<header class="header">
-    <nav class="navbar container">
-
-        <a href="#home" class="brand">
-            <img src="images/logo.png" alt="8D ANIIMS">
-        </a>
-
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Toggle menu"
-                aria-expanded="false"
-                aria-controls="navLinks">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <div class="nav-links" id="navLinks">
-            <a href="#home" class="active">Home</a>
-            <a href="author.html">Album Download</a>
-            <a href="policy.html">Usage Policy</a>
-            <a href="about-8d.html">What Is 8D Audio</a>
-            <a href="https://shamalmilinda.github.io/ANIIMS-FAMILY/">ANIIMS Family</a>
-        </div>
-
-    </nav>
-</header>
-
-<main>
-
-<!-- HERO SECTION -->
-
-<section class="hero" id="home">
-
-    <div class="hero-glow"></div>
-
-    <div class="container hero-grid">
-
-        <div class="hero-content">
-
-            <div class="eyebrow">
-                <span class="live-dot"></span>
-                WELCOM, THE IMMERSIVE AUDIO EXPERIENCE
-            </div>
-
-            <h1>
-                Sound beyond
-                <span>dimensions.</span>
-            </h1>
-
-            <p class="hero-description">
-                Hey guys, My name is Don Shamal Milinda Punchihewa. Welcome here you will mostly find
-                 "Rock, Funk, Phonk, Trap, Chill Trap, Complextro, Future House, Liquid Drum & Bass,
-                  Euphoric Hardstyle" and sometimes other genres in between. I am a lover of 8D Music,
-                   so I created this channel to share with you my favorite remixes of popular songs.
-                    songs will be in 8D audio, slowed, reverb or normal.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="https://www.youtube.com/channel/UCBcRB10kwgeylmWTBaP56dg" class="btn btn-primary">
-                    YouTube
-                    
-                </a>
-
-                <a href="author.html" class="btn btn-outline">
-                      Explore Music
-                </a>
-            </div>
-
-            <div class="headphone-notice">
-                <span>♫</span>
-                Best experienced with headphones at a comfortable volume.
-            </div>
-
-        </div>
-
-        <div class="hero-visual">
-
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-            <div class="orbit orbit-three"></div>
-
-            <div class="album-card">
-
-                <div class="album-top">
-                    <span>RELEASED</span>
-                    <span>8D AUDIO</span>
-                </div>
-
-                <img id="featuredImage"
-                     src="poto-272.jpg"
-                     alt="Featured album artwork">
-
-                <div class="album-info">
-                    <div>
-                        <h3 id="featuredTitle">Calling It Love</h3>
-                        <p id="featuredSubtitle">Monthly Special</p>
-                    </div>
-
-                    <div class="equalizer" aria-hidden="true">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                </div>
-
-                <div class="carousel-controls">
-
-                    <button id="previousSlide"
-                            aria-label="Previous release">←</button>
-
-                    <div id="slideDots" class="slide-dots"></div>
-
-                    <button id="nextSlide"
-                            aria-label="Next release">→</button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- AUDIO GENRES -->
-
-<section class="section container" id="music">
-
-    <div class="section-heading reveal">
-        <div>
-            <span class="eyebrow">FIND YOUR FREQUENCY</span>
-            <h2>Explore by <span>genre.</span></h2>
-        </div>
-
-        <a href="https://www.youtube.com/channel/UCBcRB10kwgeylmWTBaP56dg" class="text-link">
-            View all music ↗
-        </a>
-    </div>
-
-    <div class="genre-grid" id="genreGrid"></div>
-
-</section>
-
-<!-- UPCOMING VERSION -->
-
-<section class="section container" id="upcoming">
-
-    <div class="release-banner reveal">
-
-        <div class="release-content">
-
-            <span class="eyebrow">THE NEXT EVOLUTION</span>
-
-            <h2>A new dimension<br>is coming.</h2>
-
-            <p>
-                Introducing the upcoming 8.1 audio version.
-                Tuned by ANIIMS STUDIO.
-            </p>
-
-            <span class="coming-soon">
-                ● COMING SOON
-            </span>
-
-            <div class="release-action">
-                <a href="author.html" class="btn btn-primary"> 
-                    Download Our 8D Audios
-                </a>
-            </div>
-
-        </div>
-
-        <div class="version-artwork">
-    <img src="images/coming soon version.jpg" alt="8.1 Next Generation Audio">
-</div>
-
-    </div>
-
-</section>
-
-<!-- ANIIMS CREATIVE UNIVERSE -->
-
-<section class="section container" id="explore">
-
-    <div class="section-heading reveal">
-        <div>
-            <span class="eyebrow"> ANIIMS FAMILY,</span>
-            <h2>The ANIIMS <span>universe.</span></h2>
-        </div>
-    </div>
-
-    <div class="creative-grid">
-
-        <article class="creative-card reveal">
-
-            <img src="images/z3.jpg"
-                 alt="VISUAL ANIIMS wallpaper collection"
-                 loading="lazy">
-
-            <div class="creative-content">
-                <span class="eyebrow">VISUAL ANIIMS</span>
-
-                <h3>Free 4K Wallpapers For Phone</h3>
-
-                <p>
-                    Discover premium wallpapers designed
-                    for your favourite devices. <br> 3.6K+ Wallpapers & 51.8K+ Downloads...
-                </p>
-
-                <a href="https://shamalmilinda.github.io/visual-aniims-wallpapers/"
-                     class="btn btn-outline"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                     Explore Wallpapers
-                </a>
-            </div>
-
-        </article>
-
-        <article class="creative-card reveal">
-
-            <img src="images/A1.jpg"
-                 alt="AI ANIIMS artwork collection"
-                 loading="lazy">
-
-            <div class="creative-content">
-
-                <span class="eyebrow">AI ANIIMS</span>
-
-                <h3>4K Anime Wallpapers</h3>
-
-                <p>
-                    AI generated artwork in stunning
-                    3840 × 2160 resolution.
-                </p>
-
-                <a href="https://www.artstation.com/shamalmilinda"
-                     class="btn btn-outline"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                     Artstation
-                </a>
-
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-<!-- FOUNDERS -->
-
-<section class="section container" id="family">
-
-    <div class="section-heading reveal">
-        <div>
-            <span class="eyebrow">THE PEOPLE BEHIND THE VISION</span>
-            <h2>Meet our <span>founders.</span></h2>
-        </div>
-
-        <a href="https://shamalmilinda.github.io/ANIIMS-FAMILY/"
-             class="text-link"
-             target="_blank"
-             rel="noopener noreferrer">
-            ANIIMS Family ↗
-        </a>
-    </div>
-
-    <div class="founder-grid">
-
-        <article class="founder-card reveal">
-
-            <img src="images/shamal.jpg"
-                 alt="ANIIMS founder"
-                 loading="lazy">
-
-            <div>
-                <span class="eyebrow">FOUNDER</span>
-
-                <h3>Don Shamal Milinda Punchihewa</h3>
-
-                <p>
-                    Founder of 8D ANIIMS, ANIIMS STUDIO,
-                    VISUAL ANIIMS, AI ANIIMS and ANTIVISUAL ENGINE.
-                </p>
-            </div>
-
-        </article>
-
-        <article class="founder-card reveal">
-
-            <img src="images/roshan.jpg"
-                 alt="ARCHI ANIIMS founder"
-                 loading="lazy">
-
-            <div>
-                <span class="eyebrow">CO-FOUNDER</span>
-
-                <h3>Don Chandika Roshan Punchihewa</h3>
-
-                <p>Founder of ARCHI ANIIMS.</p>
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-<!-- SOCIAL MEDIA -->
-
-<section class="section container" id="social">
-
-    <div class="section-heading reveal">
-        <div>
-            <span class="eyebrow">STAY CONNECTED</span>
-            <h2>Follow our <span>journey.</span></h2>
-        </div>
-    </div>
-
-    <div class="social-grid" id="socialGrid"></div>
-
-</section>
-
+<main class="scene">
+  <div class="aurora" aria-hidden="true"></div><canvas aria-hidden="true"></canvas>
+  <div class="brand">8D ANIIMS</div>
+  <div class="center">
+    <h1 class="title" aria-live="polite"><span id="intro"><span class="intro-first"></span><span class="intro-second"></span></span><span id="greeting" hidden>Merry Christmas</span></h1>
+    <button type="button" aria-pressed="false">LIGHT ON</button>
+    <div class="actions" hidden><a class="visit" href="main.html">Visit website</a></div>
+  </div>
+  <footer class="copyright">&copy; 2026 8D ANIIMS. All rights reserved.</footer>
 </main>
+<script>
+const canvas = document.querySelector("canvas");
+const ctx = canvas.getContext("2d");
+const button = document.querySelector("button");
+const intro = document.querySelector('#intro');
+const greeting = document.querySelector('#greeting');
+const actions = document.querySelector('.actions');
+const motion = matchMedia("(prefers-reduced-motion: reduce)");
+let width, height, lit = false, frame, litAt = 0;
+const stars = Array.from({length: 180}, () => [Math.random(), Math.random(), Math.random()]);
+const snow = Array.from({length: 75}, () => [Math.random(), Math.random(), Math.random()]);
+const lights = Array.from({length: 62}, () => [Math.random(), Math.random(), Math.random()]).sort((a, b) => b[1] - a[1]);
 
-<!-- FOOTER -->
+function glow(x, y, radius, color) {
+  const gradient = ctx.createRadialGradient(x, y, 0, x, y, radius);
+  gradient.addColorStop(0, color);
+  gradient.addColorStop(1, "transparent");
+  ctx.fillStyle = gradient;
+  ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+}
 
-<footer class="footer">
+function dot(x, y, radius, color) {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.arc(x, y, radius, 0, Math.PI * 2);
+  ctx.fill();
+}
 
-    <div class="container footer-main">
+function pine(x, base, size, color) {
+  ctx.fillStyle = color;
+  ctx.fillRect(x - size * .019, base - size * .13, size * .038, size * .13);
+  for (let tier = 5; tier >= 0; tier--) {
+    const top = base - size + tier * size * .12;
+    const spread = size * (.10 + tier * .029);
+    ctx.beginPath();
+    ctx.moveTo(x, top);
+    ctx.quadraticCurveTo(x + spread * .36, top + size * .20, x + spread, top + size * .30);
+    ctx.quadraticCurveTo(x, top + size * .34, x - spread, top + size * .30);
+    ctx.quadraticCurveTo(x - spread * .36, top + size * .20, x, top);
+    ctx.fill();
+  }
+}
 
-        <div class="footer-about">
+function draw(time) {
+  const seconds = time / 1000;
+  ctx.clearRect(0, 0, width, height);
+  for (const [x, y, s] of stars) {
+    dot(x * width, y * height * .81, .35 + s ** 4, "rgba(231,240,255," + (.19 + s * (.36 + .13 * Math.sin(seconds * (1 + x) + y * 40))) + ")");
+  }
 
-            <img src="images/logo.png" alt="8D ANIIMS">
+  const moonX = width * .83;
+  const moonY = height * .19;
+  const moon = Math.min(width * .07, height * .055, 44);
+  glow(moonX, moonY, moon * 3.5, "#afc8fd49");
+  dot(moonX, moonY, moon, "#e6eeff");
+  for (const [x, y, s] of stars.slice(0, 23)) {
+    const angle = x * Math.PI * 2;
+    const distance = Math.sqrt(y) * moon * .78;
+    glow(moonX + Math.cos(angle) * distance, moonY + Math.sin(angle) * distance, 2 + s * moon * .19, "#a4b6d449");
+  }
 
-            <p>
-                Redefining the way you experience sound.<br>
-                Part of the ANIIMS Family.
-            </p>
+  for (let layer = 0; layer < 3; layer++) {
+    const base = height * (.84 + layer * .068);
+    ctx.fillStyle = ["#222644", "#151a35", "#0a1024"][layer];
+    ctx.beginPath();
+    ctx.moveTo(0, base);
+    for (let x = 0; x <= width + 24; x += 24) {
+      const slope = Math.sin(x / width * 10 + layer) * height * .038;
+      ctx.lineTo(x, base + slope);
+    }
+    ctx.lineTo(width, height);
+    ctx.lineTo(0, height);
+    ctx.fill();
+    stars.slice(layer * 24, layer * 24 + 24).forEach(([x, y]) => {
+      const ground = base + Math.sin(x * 10 + layer) * height * .038;
+      pine(x * width, ground + 8, height * (.045 + y * .16), ["#182b43", "#102137", "#0a1728"][layer]);
+    });
+  }
 
-        </div>
+  const treeX = width * (width < 600 ? .78 : .81);
+  const treeBase = height * .94;
+  const treeSize = Math.min(height * .44, width * .85);
+  if (lit) glow(treeX, treeBase - treeSize * .42, treeSize * .72, "#e5a34134");
+  pine(treeX, treeBase, treeSize, "#0a1e29");
 
-        <div class="footer-links">
-            <h4>Explore</h4>
-            <a href="#home">Home</a>
-            <a href="#music">Music Categories</a>
-            <a href="author.html">Album Downloads</a>
-            <a href="about-8d.html">About 8D Audio</a>
-        </div>
+  if (lit) {
+    const progress = motion.matches ? 1 : Math.max(0, Math.min(1, (time - litAt) / 1150));
+    for (const [x, y, s] of lights.slice(0, Math.ceil(progress * lights.length))) {
+      const depth = .19 + y * .72;
+      const bulbX = treeX + (x - .5) * depth * treeSize * .43;
+      const bulbY = treeBase - treeSize + depth * treeSize;
+      const radius = 4 + s * 3 + Math.sin(seconds * 1.7 + x * 20) * 1.5;
+      glow(bulbX, bulbY, radius, s > .83 ? "#ff8a7799" : "#ffd481aa");
+      dot(bulbX, bulbY, .7 + s * 1.2, s > .83 ? "#ffc2a6" : "#fff0af");
+    }
+    ctx.globalAlpha = Math.max(0, (progress - .72) / .28);
+    const starY = treeBase - treeSize;
+    glow(treeX, starY, 36, "#ffe3a9bb");
+    ctx.font = "24px Georgia";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "#fff4c9";
+    ctx.fillText("✦", treeX, starY);
+    ctx.globalAlpha = 1;
+  }
+  const snowOpacity = lit ? .6 : .38;
+  for (const [x, y, s] of snow) {
+    const depth = s < .55 ? .24 : s < .88 ? .58 : 1;
+    const fall = (y + seconds * (.012 + depth * .055)) % 1;
+    dot(x * width + Math.sin(seconds + y * 25) * (5 + depth * 22), fall * height, .3 + depth * 1.9, "rgba(240,246,255," + snowOpacity * (s * .7 + .3) + ")");
+  }
+}
 
-<div class="footer-links">
+function render(time) {
+  draw(motion.matches ? 0 : time);
+  if (!motion.matches) frame = requestAnimationFrame(render);
+}
 
-    <h4>ANIIMS Family</h4>
+function resize() {
+  const ratio = Math.min(devicePixelRatio || 1, 2);
+  width = canvas.clientWidth;
+  height = canvas.clientHeight;
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  draw(motion.matches ? 0 : performance.now());
+}
 
-    <a href="https://shamalmilinda.github.io/ANIIMS-FAMILY/"
-       target="_blank"
-       rel="noopener noreferrer">
-        ANIIMS FAMILY
-    </a>
+button.addEventListener("click", () => {
+  lit = !lit;
+  litAt = performance.now();
+  document.querySelector(".scene").classList.toggle("lights-on", lit);
+  button.setAttribute("aria-pressed", String(lit));
+  intro.hidden = lit;
+  greeting.hidden = !lit;
+  actions.hidden = !lit;
+  if (motion.matches) draw(0);
+});
 
-    <a href="https://shamalmilinda.github.io/VISUAL-ANIIMS/"
-       target="_blank"
-       rel="noopener noreferrer">
-        VISUAL ANIIMS
-    </a>
-
-    <a href="https://shamalmilinda.github.io/ANTIVISUAL-ENGINE/"
-       target="_blank"
-       rel="noopener noreferrer">
-        AI ANIIMS
-    </a>
-
-</div>
-
-        <div class="footer-links">
-
-    <h4>Information</h4>
-
-    <a href="https://shamalmilinda.github.io/visual-aniims-wallpapers/"
-       target="_blank"
-       rel="noopener noreferrer">
-        Phone Wallpapers
-    </a>
-
-    <a href="https://shamalmilinda.github.io/AI-ANIIMS-IMAGE-BUNDLE/"
-       target="_blank"
-       rel="noopener noreferrer">
-        AI Image Bundles
-    </a>
-
-    <a href="https://shamalmilinda.github.io/AI-ANIIMS-IMAGE-PROMPT/"
-       target="_blank"
-       rel="noopener noreferrer">
-        AI Prompt Bundles
-    </a>
-
-</div>
-
-    </div>
-
-    <div class="container footer-bottom">
-
-        <span>
-            © <span id="year">2026</span>
-            8D ANIIMS. All rights reserved.
-        </span>
-
-        <span>POWERED BY ANIIMS FAMILY</span>
-
-    </div>
-
-</footer>
-
-<button class="back-to-top"
-        id="backToTop"
-        aria-label="Back to top">↑</button>
-
-<div class="toast" id="toast" role="status"></div>
-
-
-<!-- Background Soundtrack -->
-
-<audio id="backgroundMusic" autoplay loop preload="auto">
-    <source src="audios/8D ANIIMS AUDIO_1.mp3" type="audio/mpeg">
-</audio>
-
-<!-- Sound Control Button -->
-
-<button id="soundToggle"
-        class="sound-toggle"
-        type="button"
-        aria-label="Toggle background music"
-        aria-pressed="false">
-
-    <span id="soundIcon">🔇</span>
-
-    <span id="soundText">SOUND OFF</span>
-
-    <div class="sound-wave" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
-
-</button>
-
-
+addEventListener("resize", resize);
+motion.addEventListener("change", () => {
+  cancelAnimationFrame(frame);
+  render(performance.now());
+});
+resize();
+render(performance.now());
+</script>
 </body>
 </html>
+
