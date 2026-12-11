@@ -45,30 +45,27 @@
         main:not([data-ready]) .visual { filter: brightness(.35); }
 
         .room {
-            position: absolute;
-            inset: 0;
-            display: grid;
-            place-items: center;
-            transform-style: preserve-3d;
-            transform: rotateX(var(--room-pitch, 0deg))
-                       rotateY(var(--room-yaw, 0deg));
-            transition: transform 170ms ease-out;
-        }
+    position: absolute;
+    inset: 0;
 
-        .room-floor {
-            position: absolute;
-            top: 48%;
-            width: 140%;
-            height: 85%;
-            transform-origin: center top;
-            transform: rotateX(66deg) translateZ(-60px);
-            background-image:
-                linear-gradient(#95aaff40 1px, transparent 1px),
-                linear-gradient(90deg, #b795ff36 1px, transparent 1px);
-            background-size: 48px 48px;
-            mask-image: radial-gradient(ellipse at 50% 28%, #000, transparent 70%);
-            opacity: .6;
-        }
+    display: grid;
+    place-items: center;
+
+    transform-style: preserve-3d;
+
+    transform:
+        translate3d(
+            var(--room-x, 0px),
+            var(--room-y, 0px),
+            0
+        )
+        rotateX(var(--room-pitch, 0deg))
+        rotateY(var(--room-yaw, 0deg));
+
+    transition: transform 170ms ease-out;
+}
+
+        
 
         .waveform {
             position: relative;
@@ -307,13 +304,452 @@
             .room, .waveform, #confirm:active { transform: none; }
             .room, #confirm { transition: none; }
         }
+
+        /* AUTOMATIC 3D ROOM MOVEMENT */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    main[data-ready] .room {
+        animation: room-drift
+                   16s
+                   ease-in-out
+                   infinite
+                   paused;
+    }
+
+    main[data-playing] .room {
+        animation-play-state: running;
+    }
+}
+
+@keyframes room-drift {
+
+    0%, 100% {
+        translate: 0 0;
+        rotate: y 0deg;
+    }
+
+    25% {
+        translate: 2.5vw -1vh;
+        rotate: y 6deg;
+    }
+
+    50% {
+        translate: 0 1.2vh;
+        rotate: y 0deg;
+    }
+
+    75% {
+        translate: -2.5vw -.8vh;
+        rotate: y -6deg;
+    }
+}
+
+/* ====================================
+   3D NEON MUSIC ROOM
+==================================== */
+
+.visual {
+    perspective: 85vmax;
+    perspective-origin: 50% 50%;
+}
+
+/* MAIN 3D ROOM */
+
+.room {
+    position: absolute;
+    inset: 0;
+
+    display: grid;
+    place-items: center;
+
+    transform-style: preserve-3d;
+
+    transform:
+        translate3d(
+            var(--room-x, 0px),
+            var(--room-y, 0px),
+            0
+        )
+        rotateX(var(--room-pitch, 0deg))
+        rotateY(var(--room-yaw, 0deg));
+
+    transition: transform 170ms ease-out;
+}
+
+/* ====================================
+   AUTOMATIC CAMERA MOVEMENT
+==================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    main[data-ready] .room {
+        animation: room-drift
+                   16s
+                   ease-in-out
+                   infinite
+                   paused;
+    }
+
+    main[data-playing] .room {
+        animation-play-state: running;
+    }
+
+}
+
+@keyframes room-drift {
+
+    0%, 100% {
+        translate: 0 0;
+        rotate: y 0deg;
+    }
+
+    25% {
+        translate: 2.5vw -1vh;
+        rotate: y 6deg;
+    }
+
+    50% {
+        translate: 0 1.2vh;
+        rotate: y 0deg;
+    }
+
+    75% {
+        translate: -2.5vw -.8vh;
+        rotate: y -6deg;
+    }
+
+}
+
+/* ====================================
+   STUDIO STRUCTURE
+==================================== */
+
+.studio {
+    position: absolute;
+    inset: 7% 4%;
+
+    transform: translateZ(-35vmax);
+    transform-style: preserve-3d;
+
+    --depth: 78vmax;
+    --blue: #72ccff;
+    --pink: #ec8fff;
+}
+
+.studio > div {
+    isolation: isolate;
+    position: absolute;
+    border: 1px solid #9caaff47;
+}
+
+/* ====================================
+   BACK WALL
+==================================== */
+
+.studio-back {
+    inset: 0;
+
+    background:
+
+        radial-gradient(
+            ellipse at 20% 52%,
+            #2576b948,
+            transparent 55%
+        ),
+
+        radial-gradient(
+            ellipse at 80% 52%,
+            #962f9852,
+            transparent 55%
+        ),
+
+        repeating-linear-gradient(
+            90deg,
+            #090c18 0 3px,
+            #131526 3px 5px
+        );
+
+    box-shadow:
+        inset 0 0 8vmin #02020be0;
+}
+
+.studio-back::before {
+    content: "";
+
+    position: absolute;
+    inset: 9% 6%;
+
+    border: 1px solid #b2a7ff55;
+    border-radius: 1vmin;
+
+    box-shadow:
+        inset 0 0 4vmin #715bf020,
+        0 0 3vmin #846cff24;
+}
+
+/* ====================================
+   LEFT AND RIGHT WALLS
+==================================== */
+
+.studio-side {
+    top: 0;
+
+    height: 100%;
+    width: var(--depth);
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #030513 0%,
+            transparent 30% 70%,
+            #030513
+        ),
+
+        repeating-linear-gradient(
+            90deg,
+            #0b0d1c 0 2px,
+            #191b31 3px 12px,
+            #101225 13px 16px
+        );
+
+    box-shadow:
+        inset 0 0 4vmin #01020e;
+}
+
+/* LEFT BLUE WALL */
+
+.studio-left {
+    left: 0;
+
+    transform-origin: left center;
+    transform: rotateY(-90deg);
+
+    color: var(--blue);
+}
+
+/* RIGHT PURPLE WALL */
+
+.studio-right {
+    left: 100%;
+    transform-origin: left center;
+    transform: rotateY(-90deg);
+    color: var(--pink);
+}
+
+/* ====================================
+   VERTICAL NEON LIGHTS
+==================================== */
+
+.studio-side::before {
+    content: "";
+
+    position: absolute;
+    inset: 11% 0;
+
+    background: repeating-linear-gradient(
+        90deg,
+        transparent 0 calc(10% - 3px),
+        currentColor calc(10% - 3px) 10%
+    );
+
+    filter:
+        drop-shadow(0 0 9px currentColor);
+
+    opacity: .74;
+}
+
+.studio-right::before {
+    transform: scaleX(-1);
+}
+
+/* HORIZONTAL NEON STRIPS */
+
+.studio-side::after {
+    content: "";
+
+    position: absolute;
+    inset: 4% 0;
+
+    border-block: 2px solid currentColor;
+
+    box-shadow:
+        0 0 16px currentColor,
+        inset 0 0 20px currentColor;
+
+    opacity: .42;
+}
+
+/* ====================================
+   CEILING AND FLOOR
+==================================== */
+
+.studio-ceiling,
+.room-floor {
+    position: absolute;
+
+    width: 100%;
+    height: var(--depth);
+
+    left: 0;
+
+    background-color: #090b19;
+
+    background-image:
+
+        linear-gradient(
+            90deg,
+            #5089ef33,
+            transparent 36% 64%,
+            #ba4adb33
+        ),
+
+        linear-gradient(
+            #bfcaff20 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            #bfcaff20 1px,
+            transparent 1px
+        );
+
+    background-size:
+        100% 100%,
+        100% 9.09%,
+        8.333% 100%;
+}
+
+/* ====================================
+   3D CEILING
+==================================== */
+
+.studio-ceiling {
+    top: 0;
+
+    transform-origin: center top;
+    transform: rotateX(90deg);
+}
+
+.studio-ceiling::after {
+    content: "";
+
+    position: absolute;
+    inset: 0 23%;
+
+    border-inline: 3px solid #c0caff88;
+
+    filter:
+        drop-shadow(0 0 9px #9687ff);
+}
+
+/* ====================================
+   3D REFLECTIVE FLOOR
+==================================== */
+
+.room-floor {
+    top: 100%;
+    transform-origin: center top;
+    transform: rotateX(90deg);
+
+    background-position: bottom;
+}
+
+/* FLOOR LIGHT REFLECTIONS */
+
+.room-floor::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+
+        radial-gradient(
+            ellipse 26% 48% at 21% 17%,
+            #4cafff42,
+            transparent
+        ),
+
+        radial-gradient(
+            ellipse 26% 48% at 79% 17%,
+            #d966ff42,
+            transparent
+        );
+}
+
+/* ====================================
+   FLOATING AUDIO WAVEFORM
+==================================== */
+
+.waveform {
+    width: min(68vw, 1040px);
+
+    transform: translateZ(3vmin);
+
+    filter:
+        drop-shadow(0 0 14px #9475ff66);
+}
+
+/* ====================================
+   STUDIO TITLE
+==================================== */
+
+.release-credit {
+    text-shadow:
+        0 2px 12px #03030c,
+        0 0 32px #03030c;
+}
+
+/* ====================================
+   MOBILE RESPONSIVE
+==================================== */
+
+@media (orientation: portrait) {
+
+    .waveform {
+        width: 73vw;
+        gap: 2px;
+    }
+
+}
+
+/* ====================================
+   REDUCED MOTION
+==================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .room {
+        animation: none;
+        transform: none;
+        transition: none;
+    }
+
+    .waveform {
+        transform: none;
+    }
+
+    main[data-playing] .waveform span {
+        animation: none;
+    }
+
+}
     </style>
 </head>
 <body>
     <main id="experience">
         <div class="visual" aria-hidden="true">
             <div class="room" id="room">
-                <div class="room-floor"></div>
+                <div class="studio">
+                    <div class="studio-back"></div>
+                    <div class="studio-left studio-side"></div>
+                    <div class="studio-right studio-side"></div>
+                    <div class="studio-ceiling"></div>
+                    <div class="room-floor"></div>
+                </div>
                 <div class="waveform" id="waveform"></div>
             </div>
         </div>
@@ -424,36 +860,107 @@
         let requestNoticeShown = false;
 
         function followPointer(event) {
-            if (motionPreference.matches || !experience.hasAttribute('data-ready')) return;
 
-            pointerX = (event.clientX / window.innerWidth - .5) * 2;
-            pointerY = (event.clientY / window.innerHeight - .5) * 2;
+    if (
+        motionPreference.matches ||
+        !experience.hasAttribute("data-ready")
+    ) return;
 
-            if (roomFrame) return;
+    pointerX =
+        (event.clientX / window.innerWidth - 0.5) * 2;
 
-            roomFrame = requestAnimationFrame(() => {
-                roomFrame = 0;
-                room.style.setProperty('--room-yaw', (pointerX * 13) + 'deg');
-                room.style.setProperty('--room-pitch', (-pointerY * 9) + 'deg');
-            });
-        }
+    pointerY =
+        (event.clientY / window.innerHeight - 0.5) * 2;
 
-        function centerRoom() {
-            cancelAnimationFrame(roomFrame);
-            roomFrame = 0;
-            room.style.removeProperty('--room-yaw');
-            room.style.removeProperty('--room-pitch');
-        }
+    if (roomFrame) return;
 
-        document.addEventListener('pointermove', followPointer, { passive: true });
-        document.addEventListener('pointerdown', followPointer, { passive: true });
-        document.addEventListener('pointerup', event => {
-            if (event.pointerType !== 'mouse') centerRoom();
-        }, { passive: true });
-        document.addEventListener('pointercancel', centerRoom);
-        document.documentElement.addEventListener('pointerleave', centerRoom);
-        window.addEventListener('blur', centerRoom);
-        motionPreference.addEventListener?.('change', centerRoom);
+    roomFrame = requestAnimationFrame(() => {
+
+        roomFrame = 0;
+
+        room.style.setProperty(
+            "--room-x",
+            (
+                pointerX *
+                Math.min(30, window.innerWidth * 0.028)
+            ) + "px"
+        );
+
+        room.style.setProperty(
+            "--room-y",
+            (
+                pointerY *
+                Math.min(18, window.innerHeight * 0.022)
+            ) + "px"
+        );
+
+        room.style.setProperty(
+            "--room-yaw",
+            (pointerX * 9) + "deg"
+        );
+
+        room.style.setProperty(
+            "--room-pitch",
+            (-pointerY * 6) + "deg"
+        );
+
+    });
+}
+
+function centerRoom() {
+
+    cancelAnimationFrame(roomFrame);
+
+    roomFrame = 0;
+
+    room.style.removeProperty("--room-x");
+    room.style.removeProperty("--room-y");
+    room.style.removeProperty("--room-yaw");
+    room.style.removeProperty("--room-pitch");
+
+}
+
+/* MOUSE AND TOUCH MOVEMENT */
+
+document.addEventListener(
+    "pointermove",
+    followPointer,
+    { passive: true }
+);
+
+document.addEventListener(
+    "pointerdown",
+    followPointer,
+    { passive: true }
+);
+
+document.addEventListener("pointerup", event => {
+
+    if (event.pointerType !== "mouse") {
+        centerRoom();
+    }
+
+}, { passive: true });
+
+document.addEventListener(
+    "pointercancel",
+    centerRoom
+);
+
+document.documentElement.addEventListener(
+    "pointerleave",
+    centerRoom
+);
+
+window.addEventListener(
+    "blur",
+    centerRoom
+);
+
+motionPreference.addEventListener?.(
+    "change",
+    centerRoom
+);
 
         function showStep() {
             const step = steps[stepIndex];
