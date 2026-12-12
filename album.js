@@ -2521,7 +2521,9 @@ function updateAlbumPlayer() {
   playerSeek.value = canSeek ? albumAudio.currentTime : 0;
   playerControl("elapsed").textContent = formatPlayerTime(albumAudio.currentTime);
   playerControl("duration").textContent = formatPlayerTime(duration);
-  playerPlay.textContent = albumAudio.paused ? "▶︎" : "||";
+  playerPlay.textContent = albumAudio.paused ? "▶" : "Ⅱ";
+  playerPlay.setAttribute("aria-label", albumAudio.paused ? "Play" : "Pause");
+  playerSeek.style.setProperty("--fill", (canSeek ? albumAudio.currentTime / duration * 100 : 0) + "%");
   const progress = canSeek ? albumAudio.currentTime / duration : 0;
   Array.from(playerWave.children).forEach((bar, index, bars) => {
     bar.classList.toggle("passed", (index + 1) / bars.length <= progress);
@@ -2530,8 +2532,13 @@ function updateAlbumPlayer() {
 
 const playableAlbums = albums.filter((album) => album.audioURL?.trim());
 let activeAlbumIndex = -1;
+let currentPlayerAlbum;
+let shuffleEnabled = false;
 
 function openAlbumPlayer(album) {
+  albumAudio.pause();
+  currentPlayerAlbum = album;
+  playerControl("favourite").setAttribute("aria-pressed", String(favourites.includes(album.id)));
   setAlbumLoop(false);
   activeAlbumIndex = playableAlbums.indexOf(album);
   playerControl("previous").disabled = activeAlbumIndex <= 0;
@@ -2539,6 +2546,10 @@ function openAlbumPlayer(album) {
     activeAlbumIndex < 0 || activeAlbumIndex >= playableAlbums.length - 1;
   document.getElementById("albumPlayerTitle").textContent = album.title;
   playerControl("cover").src = album.image;
+  albumPlayer.style.setProperty(
+    "--album-background",
+    `url("${album.image}")`
+);
   playerControl("format").textContent = "8D Audio - Version " + album.version;
 
   const audioURL = album.audioURL?.trim();
@@ -2554,13 +2565,15 @@ function openAlbumPlayer(album) {
   else download.removeAttribute("download");
   download.target = file ? "_self" : "_blank";
   if (audioURL) albumAudio.src = audioURL;
+  else { albumAudio.removeAttribute("src"); albumAudio.load(); }
   updateAlbumPlayer();
   if (!albumPlayer.open) albumPlayer.showModal();
 }
 
 for (const [name, offset] of [["previous", -1], ["next", 1]]) {
   playerControl(name).addEventListener("click", () => {
-    const nextAlbum = playableAlbums[activeAlbumIndex + offset];
+    const choices = playableAlbums.filter(a => a !== currentPlayerAlbum);
+    const nextAlbum = shuffleEnabled && choices.length ? choices[Math.floor(Math.random() * choices.length)] : playableAlbums[activeAlbumIndex + offset];
     if (nextAlbum) openAlbumPlayer(nextAlbum);
   });
 }
@@ -3094,3 +3107,13 @@ document.getElementById("year").textContent = new Date().getFullYear();
   if (document.fonts) document.fonts.ready.then(updateTitle);
   updateTitle();
 })();
+
+playerControl("favourite").addEventListener("click", () => { if (!currentPlayerAlbum) return; toggleFavourite(currentPlayerAlbum.id); playerControl("favourite").setAttribute("aria-pressed", String(favourites.includes(currentPlayerAlbum.id))); });
+playerControl("shuffle").addEventListener("click", () => { shuffleEnabled = !shuffleEnabled; playerControl("shuffle").setAttribute("aria-pressed", String(shuffleEnabled)); });
+function syncPlayerVolume(){playerVolume.style.setProperty("--fill", (albumAudio.muted ? 0 : albumAudio.volume * 100) + "%"); playerControl("mute").setAttribute("aria-pressed", String(albumAudio.muted)); playerControl("mute").setAttribute("aria-label", albumAudio.muted ? "Unmute" : "Mute");}
+playerControl("mute").addEventListener("click", () => {albumAudio.muted = !albumAudio.muted; syncPlayerVolume();});
+playerVolume.addEventListener("input", () => {albumAudio.muted = false; syncPlayerVolume();});
+albumAudio.addEventListener("volumechange", syncPlayerVolume); syncPlayerVolume();
+playerControl("cover").src = album.image;
+
+

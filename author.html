@@ -362,36 +362,25 @@
 </main>
 
 <dialog id="albumPlayer" class="album-player" aria-labelledby="albumPlayerTitle">
-    <div class="album-player-header">
-        <strong>8D ANIIMS</strong>
-        <button type="button" data-player="close" aria-label="Close player">×</button>
-    </div>
-    <div class="album-player-track">
-        <img data-player="cover" alt="" width="64" height="64">
-        <div>
-            <h2 id="albumPlayerTitle"></h2>
-            <p data-player="format"></p>
-        </div>
-    </div>
-    <audio data-player="audio" preload="metadata"></audio>
-    <div data-player="controls" hidden>
-        <div class="album-player-wave" aria-hidden="true" data-player="wave"></div>
-        <input data-player="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="Playback position" disabled>
-        <div class="album-player-times">
-            <span data-player="elapsed">0:00</span><span data-player="duration">0:00</span>
-        </div>
-        <div class="album-player-transport">
-            <button type="button" data-player="previous" aria-label="Previous playable album">|‹</button>
-            <button type="button" class="album-player-play" data-player="play">Play</button>
-            <button type="button" data-player="next" aria-label="Next playable album">›|</button>
-        </div>
-        <button type="button" class="album-player-loop" data-player="loop" aria-pressed="false">↻ Loop</button>
-        <label class="album-player-volume">Volume
-            <input data-player="volume" type="range" min="0" max="100" value="65">
-        </label>
-    </div>
-    <p class="album-player-status" data-player="status" role="status"></p>
-    <a class="album-player-download" data-player="download" target="_blank" rel="noopener noreferrer">Download album</a>
+<div class="album-player-header"><strong>8D ANIIMS</strong><button type="button" data-player="close" aria-label="Close player" >×</button></div>
+<div class="album-player-track"><img data-player="cover" alt="" hidden><div><h2 id="albumPlayerTitle"></h2><p data-player="format"></p></div><button type="button" data-player="favourite" aria-label="Favourite" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></button></div>
+<audio data-player="audio" preload="metadata"></audio>
+<div data-player="controls" hidden>
+<div data-player="wave" hidden></div>
+<input data-player="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="Playback position" disabled>
+<div class="album-player-times"><span data-player="elapsed">0:00</span><span data-player="duration">0:00</span></div>
+<div class="album-player-transport">
+<button type="button" data-player="shuffle" aria-label="Shuffle" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c2 0 4-3 5-6m3-5c1-1 2-1 4-1h3m-4-4 4 4-4 4"/></svg></button>
+<button type="button" data-player="previous" aria-label="Previous playable album" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5v14M19 5 9 12l10 7z"/></svg></button>
+<button type="button" data-player="play" aria-label="Play" class="album-player-play">▶</button>
+<button type="button" data-player="next" aria-label="Next playable album" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5v14M5 5l10 7-10 7z"/></svg></button>
+<button type="button" data-player="loop" aria-label="Repeat" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3"/></svg></button>
+</div>
+<div class="album-player-volume"><button type="button" data-player="mute" aria-label="Mute" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button><input data-player="volume" type="range" min="0" max="100" value="65" aria-label="Volume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></div>
+<div class="player-caption"><span>♫ 8D AUDIO EXPERIENCE</span><span>PREVIEW</span></div>
+</div>
+<p class="album-player-status" data-player="status" role="status"></p>
+<a class="album-player-download" data-player="download" target="_blank" rel="noopener noreferrer">Download album</a>
 </dialog>
 
 
