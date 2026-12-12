@@ -361,6 +361,40 @@
 
 </main>
 
+<dialog id="albumPlayer" class="album-player" aria-labelledby="albumPlayerTitle">
+    <div class="album-player-header">
+        <strong>♫ 8D ANIIMS</strong>
+        <button type="button" data-player="close" aria-label="Close player">×</button>
+    </div>
+    <div class="album-player-track">
+        <img data-player="cover" alt="" width="64" height="64">
+        <div>
+            <h2 id="albumPlayerTitle"></h2>
+            <p data-player="format"></p>
+        </div>
+    </div>
+    <audio data-player="audio" preload="metadata"></audio>
+    <div data-player="controls" hidden>
+        <div class="album-player-wave" aria-hidden="true" data-player="wave"></div>
+        <input data-player="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="Playback position" disabled>
+        <div class="album-player-times">
+            <span data-player="elapsed">0:00</span><span data-player="duration">0:00</span>
+        </div>
+        <div class="album-player-transport">
+            <button type="button" data-player="previous" aria-label="Previous playable album">|‹</button>
+            <button type="button" class="album-player-play" data-player="play">Play</button>
+            <button type="button" data-player="next" aria-label="Next playable album">›|</button>
+        </div>
+        <button type="button" class="album-player-loop" data-player="loop" aria-pressed="false">↻ Loop</button>
+        <label class="album-player-volume">Volume
+            <input data-player="volume" type="range" min="0" max="100" value="65">
+        </label>
+    </div>
+    <p class="album-player-status" data-player="status" role="status"></p>
+    <a class="album-player-download" data-player="download" target="_blank" rel="noopener noreferrer">Download album</a>
+</dialog>
+
+
 <!-- FOOTER -->
 
 <footer class="footer">

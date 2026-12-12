@@ -16,6 +16,8 @@ const albums = [
   {
     id: 9999999999996,
     title: "Cross The Line",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAU8poUDiRZRqsppjzv-FmHAUUoQ5Gyplktuu904DLWZow?e=3N3V7K&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAU8poUDiRZRqsppjzv-FmHAUUoQ5Gyplktuu904DLWZow?e=3N3V7K&download=1",
     category: "monthly",
     image: "images/poto-273.jpg",
     frequency: "44100 Hz",
@@ -29,6 +31,8 @@ const albums = [
   {
     id: 9999999999997,
     title: "Calling it love",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAGAsmXIRTDT7iz6D0hgSOXAbtITFSnTUh9SRpJfDKgWLU?e=PcP973&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAGAsmXIRTDT7iz6D0hgSOXAbtITFSnTUh9SRpJfDKgWLU?e=PcP973&download=1",
     category: "monthly",
     image: "images/poto-272.jpg",
     frequency: "44100 Hz",
@@ -42,6 +46,8 @@ const albums = [
   {
     id: 9999999999998,
     title: "Broken heart",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAAAibJRnxBQr_FdAtc6kEHAUqdJTQ3oWVScQ8E4CWOE_c?e=scs7Id&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAAAibJRnxBQr_FdAtc6kEHAUqdJTQ3oWVScQ8E4CWOE_c?e=scs7Id&download=1",
     category: "monthly",
     image: "images/poto-271.jpg",
     frequency: "44100 Hz",
@@ -55,6 +61,8 @@ const albums = [
   {
     id: 9999999999999,
     title: "8D ANIIMS FOURTH YEAR CELEBRATION PARTY",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAlyK34cJVlRLao49WXoLw5AR4OzhTjOPGD2s8FukRua1c?e=NJzKLb&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAlyK34cJVlRLao49WXoLw5AR4OzhTjOPGD2s8FukRua1c?e=NJzKLb&download=1",
     category: "celebration",
     image: "images/poto-277.jpg",
     frequency: "44100 Hz",
@@ -68,6 +76,8 @@ const albums = [
   {
     id: 10000000000000,
     title: "9PM Your love (Extended mix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD6hntQKcFeRoYlVGrrKP0iAWJhbquk3jkDMpsjwCfWmvg?e=OlL4HD&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD6hntQKcFeRoYlVGrrKP0iAWJhbquk3jkDMpsjwCfWmvg?e=OlL4HD&download=1",
     category: "monthly",
     image: "images/poto-275.jpg",
     frequency: "44100 Hz",
@@ -81,6 +91,8 @@ const albums = [
   {
     id: 10000000000001,
     title: "Ibiza - no sleep tonight",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAW8_W5A8d1QZaL_EQKYk4XAQhmGLl7lfow71wEHZaoRqU?e=dDDfQK&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAW8_W5A8d1QZaL_EQKYk4XAQhmGLl7lfow71wEHZaoRqU?e=dDDfQK&download=1",
     category: "monthly",
     image: "images/poto-276.jpg",
     frequency: "44100 Hz",
@@ -94,6 +106,8 @@ const albums = [
   {
     id: 10000000000002,
     title: "Bad 4 me",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAoHKKUdwXySa3RpTIp_qKeAaL_0Iu3Nt7m2epmeVNIoyo?e=wlfvYC&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAoHKKUdwXySa3RpTIp_qKeAaL_0Iu3Nt7m2epmeVNIoyo?e=wlfvYC&download=1",
     category: "monthly",
     image: "images/poto-270.jpg",
     frequency: "44100 Hz",
@@ -107,6 +121,8 @@ const albums = [
   {
     id: 10000000000003,
     title: "All night long",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCAImoMuVWiT56GcF2UbktvAXomd7DJG-twRj5hlKjqogY?e=ma24pG&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCAImoMuVWiT56GcF2UbktvAXomd7DJG-twRj5hlKjqogY?e=ma24pG&download=1",
     category: "monthly",
     image: "images/poto-269.jpg",
     frequency: "44100 Hz",
@@ -120,6 +136,8 @@ const albums = [
   {
     id: 10000000000004,
     title: "A kiss",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCDtGhi-K8rQqgEeGfa2EsDAUzt6Aa_ePDYsxyYqvgTzUA?e=PeCpGS&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCDtGhi-K8rQqgEeGfa2EsDAUzt6Aa_ePDYsxyYqvgTzUA?e=PeCpGS&download=1",
     category: "monthly",
     image: "images/poto-268.jpg",
     frequency: "44100 Hz",
@@ -133,6 +151,8 @@ const albums = [
   {
     id: 10000000000005,
     title: "Yale yale",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAfABMRCJasR7qyjWJtFTjbAW9ikEQ82SVt1zMw6HTCv_A?e=jVina8&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAfABMRCJasR7qyjWJtFTjbAW9ikEQ82SVt1zMw6HTCv_A?e=jVina8&download=1",
     category: "monthly",
     image: "images/poto-267.jpg",
     frequency: "44100 Hz",
@@ -146,6 +166,8 @@ const albums = [
   {
     id: 10000000000006,
     title: "Falling in love",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDzTD5YasYeRbKk4YTB1SWrAY8rC8eqAAKdbyZ_t0DJqdU?e=syawfu&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDzTD5YasYeRbKk4YTB1SWrAY8rC8eqAAKdbyZ_t0DJqdU?e=syawfu&download=1",
     category: "monthly",
     image: "images/poto-266.jpg",
     frequency: "44100 Hz",
@@ -159,6 +181,8 @@ const albums = [
   {
     id: 10000000000007,
     title: "Eternally",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBml6THG-RLQqAyqF72AtaTAeyI3SuPaPLTbXTjihCnyeA?e=4Czxnk&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBml6THG-RLQqAyqF72AtaTAeyI3SuPaPLTbXTjihCnyeA?e=4Czxnk&download=1",
     category: "monthly",
     image: "images/poto-265.jpg",
     frequency: "44100 Hz",
@@ -172,6 +196,8 @@ const albums = [
   {
     id: 10000000000008,
     title: "Dreaming",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBJsmmrABTsQoqWGVD-x9n-AVcmfouDwOrnrczdDNjzMRM?e=aRJkUp&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBJsmmrABTsQoqWGVD-x9n-AVcmfouDwOrnrczdDNjzMRM?e=aRJkUp&download=1",
     category: "monthly",
     image: "images/poto-264.jpg",
     frequency: "44100 Hz",
@@ -185,6 +211,8 @@ const albums = [
   {
     id: 10000000000009,
     title: "Dancing",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAsIWSG5uLkRqFTUvtZ_qsoAY7Jxuds7meQlvx132qC0tk?e=PGgec8&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAsIWSG5uLkRqFTUvtZ_qsoAY7Jxuds7meQlvx132qC0tk?e=PGgec8&download=1",
     category: "monthly",
     image: "images/poto-263.jpg",
     frequency: "44100 Hz",
@@ -198,6 +226,8 @@ const albums = [
   {
     id: 10000000000010,
     title: "All of me",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCHO8q09XSTTZbWa-Y4ppcfAQvGQMEQbOl1oBvbNC6BHnM?e=SSwUWU&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCHO8q09XSTTZbWa-Y4ppcfAQvGQMEQbOl1oBvbNC6BHnM?e=SSwUWU&download=1",
     category: "monthly",
     image: "images/poto-262.jpg",
     frequency: "44100 Hz",
@@ -211,6 +241,8 @@ const albums = [
   {
     id: 10000000000011,
     title: "8D ANIIMS x ANIIMS STUDIO - Lost 112 (Ultra slowed)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCSQucBWw4nTJZkbd9-0tEGAY05-I6a3ia5Wp-X1CynRFo?e=yfXBJf&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCSQucBWw4nTJZkbd9-0tEGAY05-I6a3ia5Wp-X1CynRFo?e=yfXBJf&download=1",
     category: "monthly",
     image: "images/poto-261.jpg",
     frequency: "44100 Hz",
@@ -224,6 +256,8 @@ const albums = [
   {
     id: 10000000000012,
     title: "NOX - Saxy Jack",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBTLYR-vtOwT6REevaCv08TAdbOx9DPuOCQG1jpiSCGn9g?e=ea35rg&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBTLYR-vtOwT6REevaCv08TAdbOx9DPuOCQG1jpiSCGn9g?e=ea35rg&download=1",
     category: "monthly",
     image: "images/poto-260.jpg",
     frequency: "44100 Hz",
@@ -237,6 +271,8 @@ const albums = [
   {
     id: 10000000000013,
     title: "M-T3CK - Lost Control",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBmoFoY0lZ7S6Ro6Aka1DBJAalXNo1T7bAPgMWcY8CRl3E?e=0RevFp&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBmoFoY0lZ7S6Ro6Aka1DBJAalXNo1T7bAPgMWcY8CRl3E?e=0RevFp&download=1",
     category: "monthly",
     image: "images/poto-259.jpg",
     frequency: "44100 Hz",
@@ -250,6 +286,8 @@ const albums = [
   {
     id: 10000000000014,
     title: "L2o - RITMO DEL SOL",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD6X-KnoYo2Qa6imWfz5BWWAVeiKinfLGwQIZaEC4oTcBI?e=fGOdty&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD6X-KnoYo2Qa6imWfz5BWWAVeiKinfLGwQIZaEC4oTcBI?e=fGOdty&download=1",
     category: "monthly",
     image: "images/poto-258.jpg",
     frequency: "44100 Hz",
@@ -263,6 +301,8 @@ const albums = [
   {
     id: 10000000000015,
     title: "EYEMAD & SANSEX - Energy",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBEAc5wcxIsTYwX4H1XiP5wAUEwD5SdGxLQWg9l4va02kk?e=mapckO&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBEAc5wcxIsTYwX4H1XiP5wAUEwD5SdGxLQWg9l4va02kk?e=mapckO&download=1",
     category: "monthly",
     image: "images/poto-257.jpg",
     frequency: "44100 Hz",
@@ -276,6 +316,8 @@ const albums = [
   {
     id: 10000000000016,
     title: "IILO - Got It",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC2nnm5d3x3QYNsEM547T92ATxtT47q6FdbmJpWcFR7bAw?e=SEsA09&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC2nnm5d3x3QYNsEM547T92ATxtT47q6FdbmJpWcFR7bAw?e=SEsA09&download=1",
     category: "monthly",
     image: "images/poto-256.jpg",
     frequency: "44100 Hz",
@@ -289,6 +331,8 @@ const albums = [
   {
     id: 10000000000017,
     title: "Vibe Week DJ Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDr3FwhBEChR6rWH-TFYNsJAUIv4D3uP9B0-acKnIfkUA0?e=dHVIni&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDr3FwhBEChR6rWH-TFYNsJAUIv4D3uP9B0-acKnIfkUA0?e=dHVIni&download=1",
     category: "celebration",
     image: "images/poto-255.jpg",
     frequency: "44100 Hz",
@@ -302,6 +346,8 @@ const albums = [
   {
     id: 10000000000018,
     title: "Vibe Week DJ Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDpPIHqa7ipQ51xmzKzejdSAYb2CstFUJPeYmH0UbUi_nQ?e=teoc0b&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDpPIHqa7ipQ51xmzKzejdSAYb2CstFUJPeYmH0UbUi_nQ?e=teoc0b&download=1",
     category: "celebration",
     image: "images/poto-254.jpg",
     frequency: "44100 Hz",
@@ -315,6 +361,8 @@ const albums = [
   {
     id: 10000000000019,
     title: "Vibe Week DJ Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBpYfWqxfxtQZaepO_5a3whAZwDBZr0AnDpJKJLU1ITI0o?e=ZPklGK&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBpYfWqxfxtQZaepO_5a3whAZwDBZr0AnDpJKJLU1ITI0o?e=ZPklGK&download=1",
     category: "celebration",
     image: "images/poto-253.jpg",
     frequency: "44100 Hz",
@@ -328,6 +376,8 @@ const albums = [
   {
     id: 10000000000020,
     title: "Vibe Week DJ Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC-VAG0cd0xSaX9x8mgW3wEAb50JBEdRmrZCN903NgfT18?e=LWz82h&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC-VAG0cd0xSaX9x8mgW3wEAb50JBEdRmrZCN903NgfT18?e=LWz82h&download=1",
     category: "celebration",
     image: "images/poto-252.jpg",
     frequency: "44100 Hz",
@@ -341,6 +391,8 @@ const albums = [
   {
     id: 10000000000021,
     title: "Vibe Week DJ Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDmHUCvYEABRqRQ5hjE36itAYUM2EI_oPfvvx5iEptab7k?e=Y0zI1F&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDmHUCvYEABRqRQ5hjE36itAYUM2EI_oPfvvx5iEptab7k?e=Y0zI1F&download=1",
     category: "celebration",
     image: "images/poto-251.jpg",
     frequency: "44100 Hz",
@@ -354,6 +406,8 @@ const albums = [
   {
     id: 10000000000022,
     title: "Vibe Week DJ Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCX9Gh8Zp3iRYIEurBizMeNAV-npvQ8C6_N4nCS-KU3ZqM?e=EBA3DY&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCX9Gh8Zp3iRYIEurBizMeNAV-npvQ8C6_N4nCS-KU3ZqM?e=EBA3DY&download=1",
     category: "celebration",
     image: "images/poto-250.jpg",
     frequency: "44100 Hz",
@@ -367,6 +421,8 @@ const albums = [
   {
     id: 10000000000023,
     title: "Vibe Week DJ Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBwUki6P1xiSI2LcnWU3ClPAfP_93oDHyNMxfZsSvSKilQ?e=Jg1dbl&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBwUki6P1xiSI2LcnWU3ClPAfP_93oDHyNMxfZsSvSKilQ?e=Jg1dbl&download=1",
     category: "celebration",
     image: "images/poto-249.jpg",
     frequency: "44100 Hz",
@@ -380,6 +436,8 @@ const albums = [
   {
     id: 10000000000024,
     title: "8D ANIIMS x ANIIMS STUDIO - Death of death",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCYv9FklNJLTKoCzY-HywFnAQZo2GdRQH3yzvpiWwYfEcw?e=dvBNNn&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCYv9FklNJLTKoCzY-HywFnAQZo2GdRQH3yzvpiWwYfEcw?e=dvBNNn&download=1",
     category: "monthly",
     image: "images/poto-248.jpg",
     frequency: "44100 Hz",
@@ -393,6 +451,8 @@ const albums = [
   {
     id: 10000000000025,
     title: "8D ANIIMS x ANIIMS STUDIO - Alone at down",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDHY-ZhsZVhR5_9yQLbiIWZAcYS75cZf0ffoOWfppIIZec?e=kKTf1d&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDHY-ZhsZVhR5_9yQLbiIWZAcYS75cZf0ffoOWfppIIZec?e=kKTf1d&download=1",
     category: "monthly",
     image: "images/poto-247.jpg",
     frequency: "44100 Hz",
@@ -406,6 +466,8 @@ const albums = [
   {
     id: 10000000000026,
     title: "8D ANIIMS x ANIIMS STUDIO - Loast 112 (Emergency version)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAppUf0qXiLTb3tQQFcoXDmAey9ksHK_HHnMUF1YMeVxXQ?e=v8YriO&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAppUf0qXiLTb3tQQFcoXDmAey9ksHK_HHnMUF1YMeVxXQ?e=v8YriO&download=1",
     category: "monthly",
     image: "images/poto-246.jpg",
     frequency: "44100 Hz",
@@ -419,6 +481,8 @@ const albums = [
   {
     id: 10000000000027,
     title: "VISERLE x PRIMITE - ALL DRIFTER",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBlW6kY2yY9QZ_cYjyjYtfUAQFDu9_gwvvylxccCbPJUDU?e=uXgI9c&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBlW6kY2yY9QZ_cYjyjYtfUAQFDu9_gwvvylxccCbPJUDU?e=uXgI9c&download=1",
     category: "monthly",
     image: "images/poto-245.jpg",
     frequency: "44100 Hz",
@@ -432,6 +496,8 @@ const albums = [
   {
     id: 10000000000028,
     title: "MIKE WILLIAMS x BROOKS x WHAT EVA - Illusion",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDYUuU-zJPPQZLcPb-bY6-yAeYDd8OaEt2BJaoh2_yTc_Y?e=5qFGYl&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDYUuU-zJPPQZLcPb-bY6-yAeYDd8OaEt2BJaoh2_yTc_Y?e=5qFGYl&download=1",
     category: "monthly",
     image: "images/poto-244.jpg",
     frequency: "44100 Hz",
@@ -445,6 +511,8 @@ const albums = [
   {
     id: 10000000000029,
     title: "Eternxlkz - SYSTEM (Slowed _ Reverb)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQA8Z-CiVvUPRrL-i0CEdTzVAXkJ26LOjziFcD2GOEE3zlA?e=VC4x2c&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQA8Z-CiVvUPRrL-i0CEdTzVAXkJ26LOjziFcD2GOEE3zlA?e=VC4x2c&download=1",
     category: "monthly",
     image: "images/poto-243.jpg",
     frequency: "44100 Hz",
@@ -458,6 +526,8 @@ const albums = [
   {
     id: 10000000000030,
     title: "Close Eyes",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQA_6Lrpdnk5QZOGAZJwN58gAeVu8gJZvafZd9CgOi5jRkg?e=30AZ0r&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQA_6Lrpdnk5QZOGAZJwN58gAeVu8gJZvafZd9CgOi5jRkg?e=30AZ0r&download=1",
     category: "monthly",
     image: "images/poto-242.jpg",
     frequency: "44100 Hz",
@@ -471,6 +541,8 @@ const albums = [
   {
     id: 10000000000031,
     title: "AZURITE - endless",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD84AvkYkFSRbjMp0SREDZuAU-LnawIO9ppIRZGhK23QU8?e=wRRwmT&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD84AvkYkFSRbjMp0SREDZuAU-LnawIO9ppIRZGhK23QU8?e=wRRwmT&download=1",
     category: "monthly",
     image: "images/poto-240.jpg",
     frequency: "44100 Hz",
@@ -484,6 +556,8 @@ const albums = [
   {
     id: 10000000000032,
     title: "clarity. - no time to waste",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBpHvQnlge6RIDknYKYlRTbASwBpfMruvVXyNL4_34JWcE?e=X6hpJg&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBpHvQnlge6RIDknYKYlRTbASwBpfMruvVXyNL4_34JWcE?e=X6hpJg&download=1",
     category: "monthly",
     image: "images/poto-241.jpg",
     frequency: "44100 Hz",
@@ -497,6 +571,8 @@ const albums = [
   {
     id: 10000000000032,
     title: "Topic - Lucid Dream",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBbDeVaG5F8RbR4xw_vNBMIAd7YYLQe2mQz3haajNe2rKc?e=RWqnl5&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBbDeVaG5F8RbR4xw_vNBMIAd7YYLQe2mQz3haajNe2rKc?e=RWqnl5&download=1",
     category: "monthly",
     image: "images/poto-238.jpg",
     frequency: "44100 Hz",
@@ -510,6 +586,8 @@ const albums = [
   {
     id: 10000000000033,
     title: "bxkq, h6itam - MI RESPIRAR",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBDUI1RtE2ERbPsGXQ6dIsZAWtTYW5YIi6iXxblBitYAnM?e=VU3ZZm&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBDUI1RtE2ERbPsGXQ6dIsZAWtTYW5YIi6iXxblBitYAnM?e=VU3ZZm&download=1",
     category: "monthly",
     image: "images/poto-237.jpg",
     frequency: "44100 Hz",
@@ -523,6 +601,8 @@ const albums = [
   {
     id: 10000000000034,
     title: "bxkq, axeos - SABE QUEBRAR",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCEgCzIlTl-TYsjQLyP3piZAUJPOGc3xjiSNC55fVwfKqk?e=8zeJUN&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCEgCzIlTl-TYsjQLyP3piZAUJPOGc3xjiSNC55fVwfKqk?e=8zeJUN&download=1",
     category: "monthly",
     image: "images/poto-236.jpg",
     frequency: "44100 Hz",
@@ -536,6 +616,8 @@ const albums = [
   {
     id: 10000000000035,
     title: "bxkq - LUZ ROJA",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCWE8YmRFYEQJ6Jnn8TrE-JAT2GKnClyPBvSqqQHU5RvBg?e=9scfb7&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCWE8YmRFYEQJ6Jnn8TrE-JAT2GKnClyPBvSqqQHU5RvBg?e=9scfb7&download=1",
     category: "monthly",
     image: "images/poto-235.jpg",
     frequency: "44100 Hz",
@@ -549,6 +631,8 @@ const albums = [
   {
     id: 10000000000036,
     title: "2026 NEW YEAR FESTIVAL CELEBRATION DJ PARTY",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB4KMiD-lEZQZFPHkV_Qi92AcREoUNmrcrf4ZR4zWngiGA?e=7mtfrM&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB4KMiD-lEZQZFPHkV_Qi92AcREoUNmrcrf4ZR4zWngiGA?e=7mtfrM&download=1",
     category: "celebration",
     image: "images/poto-239.jpg",
     frequency: "44100 Hz",
@@ -562,6 +646,8 @@ const albums = [
   {
     id: 10000000000037,
     title: "bxkq - LAS HORAS (Brazilian Funk)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAT3ZFMncw2Tqb03Q3eWpxQAe70lOgwDDqqrXqgHSu6BKc?e=fXZaiT&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAT3ZFMncw2Tqb03Q3eWpxQAe70lOgwDDqqrXqgHSu6BKc?e=fXZaiT&download=1",
     category: "monthly",
     image: "images/poto-234.jpg",
     frequency: "44100 Hz",
@@ -575,6 +661,8 @@ const albums = [
   {
     id: 10000000000038,
     title: "bxkq - BAILA MEJOR",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBBE3QAl5yYQZQp6kPvzamNAWDV4JP8TtVpP5nC_9S7yrQ?e=M7YMcC&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBBE3QAl5yYQZQp6kPvzamNAWDV4JP8TtVpP5nC_9S7yrQ?e=M7YMcC&download=1",
     category: "monthly",
     image: "images/poto-233.jpg",
     frequency: "44100 Hz",
@@ -588,6 +676,8 @@ const albums = [
    {
     id: 10000000000039,
     title: "Psychø & Kevin Havis - Universe",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB9nVlM8UktQYAwOOknTlfrAVr0ZO2-Xo5UlX0aTqH2vHM?e=Ld990C&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB9nVlM8UktQYAwOOknTlfrAVr0ZO2-Xo5UlX0aTqH2vHM?e=Ld990C&download=1",
     category: "monthly",
     image: "images/poto-229.jpg",
     frequency: "44100 Hz",
@@ -601,6 +691,8 @@ const albums = [
    {
     id: 10000000000040,
     title: "Psychø & Muizaik - Unconscious",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAVGzETrLBQSJ4Ydt2Fq6rxAfkB8XeOTqqc-m-J9A6VGtQ?e=KPLIHc&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAVGzETrLBQSJ4Ydt2Fq6rxAfkB8XeOTqqc-m-J9A6VGtQ?e=KPLIHc&download=1",
     category: "monthly",
     image: "images/poto-230.jpg",
     frequency: "44100 Hz",
@@ -614,6 +706,8 @@ const albums = [
   {
     id: 10000000000041,
     title: "8D ANIIMS x ANIIMS STUDIO - Lost 112",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDl3_r0hcm7QoseGmSx5KulAei7tBmRfNVgxwarccgs8Rg?e=a2WSyE&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDl3_r0hcm7QoseGmSx5KulAei7tBmRfNVgxwarccgs8Rg?e=a2WSyE&download=1",
     category: "monthly",
     image: "images/poto-232.jpg",
     frequency: "44100 Hz",
@@ -627,6 +721,8 @@ const albums = [
   {
     id: 10000000000042,
     title: "Psychø - Think About",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDTSNSXBN3mSZQkgSNCmLqnAXqPGn-PNihoy4B6FkgXL5U?e=6kCG01&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDTSNSXBN3mSZQkgSNCmLqnAXqPGn-PNihoy4B6FkgXL5U?e=6kCG01&download=1",
     category: "monthly",
     image: "images/poto-228.jpg",
     frequency: "44100 Hz",
@@ -640,6 +736,8 @@ const albums = [
   {
     id: 10000000000043,
     title: "Psychø - Stayin' Up",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-227.jpg",
     frequency: "44100 Hz",
@@ -653,6 +751,8 @@ const albums = [
   {
     id: 10000000000044,
     title: "2025 HAUNTED HIT 10",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "celebration",
     image: "images/poto-231.jpg",
     frequency: "44100 Hz",
@@ -666,6 +766,8 @@ const albums = [
   {
     id: 10000000000045,
     title: "Psychø - Poet",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-225.jpg",
     frequency: "44100 Hz",
@@ -679,6 +781,8 @@ const albums = [
   {
     id: 10000000000046,
     title: "Psychø - Look At Me",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-224.jpg",
     frequency: "44100 Hz",
@@ -2386,6 +2490,127 @@ function getFilteredAlbums() {
    GENERATE ALBUM CARDS
 ===================================== */
 
+
+/* Shared online player. Each album can supply its own audioURL. */
+const albumPlayer = document.getElementById("albumPlayer");
+const playerControl = (name) => albumPlayer.querySelector('[data-player="' + name + '"]');
+const albumAudio = playerControl("audio");
+const playerSeek = playerControl("seek");
+const playerPlay = playerControl("play");
+const playerStatus = playerControl("status");
+const playerVolume = playerControl("volume");
+const playerWave = playerControl("wave");
+albumAudio.volume = Number(playerVolume.value) / 100;
+
+for (let index = 0; index < 45; index += 1) {
+  const bar = document.createElement("span");
+  bar.style.setProperty("--bar-height", (9 + (index * 19 % 39)) + "px");
+  playerWave.appendChild(bar);
+}
+
+function formatPlayerTime(seconds) {
+  const wholeSeconds = Number.isFinite(seconds) ? Math.floor(seconds) : 0;
+  return Math.floor(wholeSeconds / 60) + ":" + String(wholeSeconds % 60).padStart(2, "0");
+}
+
+function updateAlbumPlayer() {
+  const duration = albumAudio.duration;
+  const canSeek = Number.isFinite(duration) && duration > 0;
+  playerSeek.disabled = !canSeek;
+  playerSeek.max = canSeek ? duration : 1;
+  playerSeek.value = canSeek ? albumAudio.currentTime : 0;
+  playerControl("elapsed").textContent = formatPlayerTime(albumAudio.currentTime);
+  playerControl("duration").textContent = formatPlayerTime(duration);
+  playerPlay.textContent = albumAudio.paused ? "Play" : "Pause";
+  const progress = canSeek ? albumAudio.currentTime / duration : 0;
+  Array.from(playerWave.children).forEach((bar, index, bars) => {
+    bar.classList.toggle("passed", (index + 1) / bars.length <= progress);
+  });
+}
+
+const playableAlbums = albums.filter((album) => album.audioURL?.trim());
+let activeAlbumIndex = -1;
+
+function openAlbumPlayer(album) {
+  setAlbumLoop(false);
+  activeAlbumIndex = playableAlbums.indexOf(album);
+  playerControl("previous").disabled = activeAlbumIndex <= 0;
+  playerControl("next").disabled =
+    activeAlbumIndex < 0 || activeAlbumIndex >= playableAlbums.length - 1;
+  document.getElementById("albumPlayerTitle").textContent = album.title;
+  playerControl("cover").src = album.image;
+  playerControl("format").textContent = "8D Audio • Version " + album.version;
+
+  const audioURL = album.audioURL?.trim();
+  playerControl("controls").hidden = !audioURL;
+  playerStatus.textContent = audioURL ? "" : "Streaming is unavailable for this album. Coming soon process. You can still open the album download.";
+  const download = playerControl("download");
+  const file = getAlbumDownloadFile(album);
+  const folder = album.downloadURL;
+  download.hidden = !file && !folder;
+  download.href = file?.href || folder || "#";
+  download.textContent = file ? "Download MP3" : "Open album folder";
+  if (file && file.origin === location.origin) download.download = "";
+  else download.removeAttribute("download");
+  download.target = file ? "_self" : "_blank";
+  if (audioURL) albumAudio.src = audioURL;
+  updateAlbumPlayer();
+  if (!albumPlayer.open) albumPlayer.showModal();
+}
+
+for (const [name, offset] of [["previous", -1], ["next", 1]]) {
+  playerControl(name).addEventListener("click", () => {
+    const nextAlbum = playableAlbums[activeAlbumIndex + offset];
+    if (nextAlbum) openAlbumPlayer(nextAlbum);
+  });
+}
+
+const playerLoop = playerControl("loop");
+
+function setAlbumLoop(enabled) {
+  albumAudio.loop = enabled;
+  playerLoop.setAttribute("aria-pressed", String(enabled));
+}
+
+playerLoop.addEventListener("click", () => setAlbumLoop(!albumAudio.loop));
+
+playerControl("close").addEventListener("click", () => albumPlayer.close());
+albumPlayer.addEventListener("close", () => {
+  setAlbumLoop(false);
+  albumAudio.pause();
+  albumAudio.removeAttribute("src");
+  albumAudio.load();
+});
+
+playerPlay.addEventListener("click", async () => {
+  if (!albumAudio.paused) {
+    albumAudio.pause();
+    return;
+  }
+  try {
+    playerStatus.textContent = "";
+    document.getElementById("backgroundMusic")?.pause();
+    await albumAudio.play();
+  } catch (error) {
+    if (albumPlayer.open && error.name !== "AbortError") {
+      playerStatus.textContent = "This audio could not play. Try the album download.";
+    }
+  }
+});
+
+playerSeek.addEventListener("input", () => {
+  if (!playerSeek.disabled) albumAudio.currentTime = Number(playerSeek.value);
+});
+playerVolume.addEventListener("input", () => {
+  albumAudio.volume = Number(playerVolume.value) / 100;
+});
+["loadedmetadata", "durationchange", "timeupdate", "play", "pause", "ended", "emptied"].forEach((event) => {
+  albumAudio.addEventListener(event, updateAlbumPlayer);
+});
+albumAudio.addEventListener("error", () => {
+  playerStatus.textContent = "This audio could not load. Try the album download.";
+});
+
 function createAlbumCard(album) {
   const isFavourite = favourites.includes(album.id);
 
@@ -2473,7 +2698,9 @@ function createAlbumCard(album) {
 
             </div>
 
-            <button class="download-btn">
+            <button type="button" class="download-btn album-listen-btn">Open player</button>
+
+            <button type="button" class="download-btn">
 
                 <svg viewBox="0 0 24 24"
                      fill="none"
@@ -2488,7 +2715,7 @@ function createAlbumCard(album) {
 
                 </svg>
 
-                Download Album
+                ${getAlbumDownloadFile(album) ? "Download MP3" : "Download Album"}
 
             </button>
 
@@ -2500,7 +2727,11 @@ function createAlbumCard(album) {
     toggleFavourite(album.id);
   });
 
-  card.querySelector(".download-btn").addEventListener("click", () => {
+  card.querySelector(".album-listen-btn").addEventListener("click", () => {
+    openAlbumPlayer(album);
+  });
+
+  card.querySelector(".download-btn:not(.album-listen-btn)").addEventListener("click", () => {
     downloadAlbum(album);
   });
 
@@ -2605,7 +2836,32 @@ function openExternal(url) {
   }
 }
 
+function getAlbumDownloadFile(album) {
+  const source = album.fileDownloadURL?.trim() || album.audioURL?.trim();
+  if (!source) return null;
+
+  try {
+    const url = new URL(source, document.baseURI);
+    const supported = ["https:", "http:", "file:"].includes(url.protocol);
+    if (!supported) return null;
+    return album.fileDownloadURL?.trim() || url.origin === location.origin ? url : null;
+  } catch {
+    return null;
+  }
+}
+
 function downloadAlbum(album) {
+  const file = getAlbumDownloadFile(album);
+  if (file) {
+    const link = document.createElement("a");
+    link.href = file.href;
+    if (file.origin === location.origin) link.download = "";
+    document.body.append(link);
+    link.click();
+    link.remove();
+    return;
+  }
+
   if (!album.downloadURL) {
     showToast("This album is not available for download yet.");
 
@@ -2797,4 +3053,44 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
     updateButton();
 
+})();
+
+
+(() => {
+  const title = document.getElementById("albumPlayerTitle");
+  if (!title) return;
+  const player = title.closest("dialog");
+  if (!player) return;
+
+  function updateTitle() {
+    if (!player.open) return;
+    const label = title.textContent;
+    let text = title.querySelector(".album-player-title-text");
+
+    if (!text) {
+      text = document.createElement("span");
+      text.className = "album-player-title-text";
+      text.textContent = label;
+      title.replaceChildren(text);
+    }
+
+    const width = title.clientWidth;
+    if (!width) return;
+    text.style.maxWidth = "none";
+    const distance = Math.ceil(text.getBoundingClientRect().width);
+    text.style.removeProperty("max-width");
+    const overflow = distance > width + 1;
+    title.classList.toggle("is-scrolling", overflow);
+    if (!overflow) return;
+
+    text.style.setProperty("--title-start", ((width + distance) / 2) + "px");
+    text.style.setProperty("--title-end", (-(width + distance) / 2) + "px");
+    text.style.setProperty("--title-duration", Math.max(6, (width + distance) / 65) + "s");
+  }
+
+  new MutationObserver(updateTitle).observe(title, { childList: true, characterData: true, subtree: true });
+  new MutationObserver(updateTitle).observe(player, { attributes: true, attributeFilter: ["open"] });
+  if ("ResizeObserver" in window) new ResizeObserver(updateTitle).observe(title);
+  if (document.fonts) document.fonts.ready.then(updateTitle);
+  updateTitle();
 })();
