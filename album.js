@@ -2521,7 +2521,7 @@ function updateAlbumPlayer() {
   playerSeek.value = canSeek ? albumAudio.currentTime : 0;
   playerControl("elapsed").textContent = formatPlayerTime(albumAudio.currentTime);
   playerControl("duration").textContent = formatPlayerTime(duration);
-  playerPlay.textContent = albumAudio.paused ? "Play" : "Pause";
+  playerPlay.textContent = albumAudio.paused ? "▶︎" : "||";
   const progress = canSeek ? albumAudio.currentTime / duration : 0;
   Array.from(playerWave.children).forEach((bar, index, bars) => {
     bar.classList.toggle("passed", (index + 1) / bars.length <= progress);
@@ -2539,11 +2539,11 @@ function openAlbumPlayer(album) {
     activeAlbumIndex < 0 || activeAlbumIndex >= playableAlbums.length - 1;
   document.getElementById("albumPlayerTitle").textContent = album.title;
   playerControl("cover").src = album.image;
-  playerControl("format").textContent = "8D Audio • Version " + album.version;
+  playerControl("format").textContent = "8D Audio - Version " + album.version;
 
   const audioURL = album.audioURL?.trim();
   playerControl("controls").hidden = !audioURL;
-  playerStatus.textContent = audioURL ? "" : "Streaming is unavailable for this album. Coming soon process. You can still open the album download.";
+  playerStatus.textContent = audioURL ? "" : "Streaming is unavailable for this album.Coming soon process. You can still open the album download.";
   const download = playerControl("download");
   const file = getAlbumDownloadFile(album);
   const folder = album.downloadURL;
