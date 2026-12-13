@@ -14,6 +14,21 @@ const CONFIG = {
 
 const albums = [
   {
+    id: 9999999999995,
+    title: "Alok & Alan Walker - Headlights (feat. KIDDO)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAQtvhXaK-VQoYFzxWy5yAeAdieDBFh6Nr5yqLKP8kRJ9Q?e=vPNoXB&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAQtvhXaK-VQoYFzxWy5yAeAdieDBFh6Nr5yqLKP8kRJ9Q?e=vPNoXB&download=1",
+    category: "monthly",
+    image: "images/poto-278.jpg",
+    frequency: "44100 Hz",
+    bitrate: "192 kbit/s",
+    size: 4.70,
+    files: "02",
+    version: "8.1 BETA",
+    downloadURL: "https://1drv.ms/f/c/151943d63749d2ee/IgDPMN70tU9DSohyD6AZsDN2AZKydMEQLtKi17GYhmnkXwI?e=f6Nhv3",
+  },
+
+  {
     id: 9999999999996,
     title: "Cross The Line",
     audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAU8poUDiRZRqsppjzv-FmHAUUoQ5Gyplktuu904DLWZow?e=3N3V7K&download=1",

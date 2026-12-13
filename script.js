@@ -24,6 +24,12 @@ const LINKS = {
 
 const featuredReleases = [
   {
+    title: "Alok & Alan Walker - Headlights (feat. KIDDO)",
+    subtitle: "Monthly Special",
+    image: "images/poto-278.jpg",
+  },
+
+  {
     title: "Cross the line",
     subtitle: "Monthly Special",
     image: "images/poto-273.jpg",
