@@ -751,8 +751,8 @@ const albums = [
   {
     id: 10000000000043,
     title: "Psychø - Stayin' Up",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAJ6Hs1kJxgQpYaarLZlYPYATBwGESrLR-LNIEKX24xf1I?e=xONsHU&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAJ6Hs1kJxgQpYaarLZlYPYATBwGESrLR-LNIEKX24xf1I?e=xONsHU&download=1",
     category: "monthly",
     image: "images/poto-227.jpg",
     frequency: "44100 Hz",
@@ -766,8 +766,8 @@ const albums = [
   {
     id: 10000000000044,
     title: "2025 HAUNTED HIT 10",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDlv6KEOpXWS5Il_AzgJOH7AeEkbCNAodcgXGPR0b7JUrM?e=stcvEg&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDlv6KEOpXWS5Il_AzgJOH7AeEkbCNAodcgXGPR0b7JUrM?e=stcvEg&download=1",
     category: "celebration",
     image: "images/poto-231.jpg",
     frequency: "44100 Hz",
@@ -781,8 +781,8 @@ const albums = [
   {
     id: 10000000000045,
     title: "Psychø - Poet",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBiJKwuPh49Rp7SyjmkBeJ8ATj5v0Jzm3hvkJB2GZYx1O0?e=iMU8dD&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBiJKwuPh49Rp7SyjmkBeJ8ATj5v0Jzm3hvkJB2GZYx1O0?e=iMU8dD&download=1",
     category: "monthly",
     image: "images/poto-225.jpg",
     frequency: "44100 Hz",
@@ -796,8 +796,8 @@ const albums = [
   {
     id: 10000000000046,
     title: "Psychø - Look At Me",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC21f89I1sdR4yGiKd2yYEAAfDMXUWcY1vzH7rOazj09rc?e=6c50OD&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC21f89I1sdR4yGiKd2yYEAAfDMXUWcY1vzH7rOazj09rc?e=6c50OD&download=1",
     category: "monthly",
     image: "images/poto-224.jpg",
     frequency: "44100 Hz",
@@ -811,6 +811,8 @@ const albums = [
   {
     id: 10000000000047,
     title: "Psychø - Gee Thing",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD4iMTIMmogS453Mjo0wPoXAfruIG5SLsIyGiz52dQZa9Q?e=gb4LqS&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD4iMTIMmogS453Mjo0wPoXAfruIG5SLsIyGiz52dQZa9Q?e=gb4LqS&download=1",
     category: "monthly",
     image: "images/poto-223.jpg",
     frequency: "44100 Hz",
@@ -824,6 +826,8 @@ const albums = [
    {
     id: 10000000000047,
     title: "KORDHELL x MAJED - EVENT HORIZON [Remake]",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBL5WJJPX13TKMoYAmcc6gKAU2wfPaD7V2JIbEJI5dlcUM?e=tAJJnu&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBL5WJJPX13TKMoYAmcc6gKAU2wfPaD7V2JIbEJI5dlcUM?e=tAJJnu&download=1",
     category: "monthly",
     image: "images/poto-222.jpg",
     frequency: "44100 Hz",
@@ -837,6 +841,8 @@ const albums = [
   {
     id: 10000000000048,
     title: "KORDHELL x MAJED - EVENT HORIZON",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCybHZEGJNYRZmo8JXT_E09AScCmOwK5nytlKTH0Vpca9U?e=BtGoGK&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCybHZEGJNYRZmo8JXT_E09AScCmOwK5nytlKTH0Vpca9U?e=BtGoGK&download=1",
     category: "monthly",
     image: "images/poto-221.jpg",
     frequency: "44100 Hz",
@@ -850,6 +856,8 @@ const albums = [
   {
     id: 10000000000049,
     title: "8D ANIIMS Third Year Celebration Party",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBP8JrVs-BSQ69vFx5xU-L8AZV4TzXfRHEkvWY_2LVVqWk?e=SRjKyI&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBP8JrVs-BSQ69vFx5xU-L8AZV4TzXfRHEkvWY_2LVVqWk?e=SRjKyI&download=1",
     category: "celebration",
     image: "images/poto-220.jpg",
     frequency: "44100 Hz",
@@ -863,6 +871,8 @@ const albums = [
   {
     id: 10000000000050,
     title: "Eternxlkz - SLAY 2",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDzUG2u-wyaR7V89kwwRJGdAbG81qUIt9uZw-WpeQyUlx8?e=ucgVWs&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDzUG2u-wyaR7V89kwwRJGdAbG81qUIt9uZw-WpeQyUlx8?e=ucgVWs&download=1",
     category: "monthly",
     image: "images/poto-219.jpg",
     frequency: "44100 Hz",
@@ -876,6 +886,8 @@ const albums = [
   {
     id: 10000000000051,
     title: "Eternxlkz - SENTE MAIS",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDHund6IDboT41zL8YFkzNQAcupc_k_JkkwFJtMYBsOr5Y?e=7d2w3q&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDHund6IDboT41zL8YFkzNQAcupc_k_JkkwFJtMYBsOr5Y?e=7d2w3q&download=1",
     category: "monthly",
     image: "images/poto-218.jpg",
     frequency: "44100 Hz",
@@ -889,6 +901,8 @@ const albums = [
   {
     id: 10000000000052,
     title: "Eternxlkz - SENTE MAIS (Slowed _ Reverb)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD_XwN8MuyjQ56TMT6OYuoFAccBT54PwwyoUPkEV3CIrBs?e=S0yQXB&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD_XwN8MuyjQ56TMT6OYuoFAccBT54PwwyoUPkEV3CIrBs?e=S0yQXB&download=1",
     category: "monthly",
     image: "images/poto-217.jpg",
     frequency: "44100 Hz",
@@ -902,6 +916,8 @@ const albums = [
   {
     id: 10000000000053,
     title: "Eternxlkz - ROMANO",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCNVfdqhA3CT4A-LVOWydalAdtLrP7t7xfOOkf0Lfcqspw?e=kvphcC&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCNVfdqhA3CT4A-LVOWydalAdtLrP7t7xfOOkf0Lfcqspw?e=kvphcC&download=1",
     category: "monthly",
     image: "images/poto-216.jpg",
     frequency: "44100 Hz",
@@ -915,6 +931,8 @@ const albums = [
   {
     id: 10000000000054,
     title: "Eternxlkz - Nada Sem Pero",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQA5Jpah3Mv_TpHeVo4_-iWOASnvOA-vpsdkOEJE_95Q_J4?e=KCxdRE&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQA5Jpah3Mv_TpHeVo4_-iWOASnvOA-vpsdkOEJE_95Q_J4?e=KCxdRE&download=1",
     category: "monthly",
     image: "images/poto-215.jpg",
     frequency: "44100 Hz",
@@ -928,6 +946,8 @@ const albums = [
   {
     id: 10000000000055,
     title: "Eternxlkz - Nada Baddie",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCeMGe0_6fRT5-BVpuEBrzbAZrNeLV-ZzwSLIoaxZaSMWk?e=6hKfZC&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCeMGe0_6fRT5-BVpuEBrzbAZrNeLV-ZzwSLIoaxZaSMWk?e=6hKfZC&download=1",
     category: "monthly",
     image: "images/poto-214.jpg",
     frequency: "44100 Hz",
@@ -941,6 +961,8 @@ const albums = [
   {
     id: 10000000000056,
     title: "Eternxlkz - DRESS 2",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC51NIo64s_TIfuxCUJbZ23AbXI2850DI8LILod6emKXEU?e=6b512H&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC51NIo64s_TIfuxCUJbZ23AbXI2850DI8LILod6emKXEU?e=6b512H&download=1",
     category: "monthly",
     image: "images/poto-213.jpg",
     frequency: "44100 Hz",
@@ -954,6 +976,8 @@ const albums = [
   {
     id: 10000000000057,
     title: "Eternxlkz - ABUSE",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB8NHGvfbfsSY7qhlaAzJGRAe0GP8jtjHFxNygGwdayoHw?e=92eyt0&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB8NHGvfbfsSY7qhlaAzJGRAe0GP8jtjHFxNygGwdayoHw?e=92eyt0&download=1",
     category: "monthly",
     image: "images/poto-212.jpg",
     frequency: "44100 Hz",
@@ -967,6 +991,8 @@ const albums = [
   {
     id: 10000000000058,
     title: "T _ Sugah, Eddy Don't Sail _ Scrufizzer - On _ On",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBBLvR5zAUwRaaZIGh-PPZBARonnkYnssiStWjdM2BScG8?e=ZFtvNn&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBBLvR5zAUwRaaZIGh-PPZBARonnkYnssiStWjdM2BScG8?e=ZFtvNn&download=1",
     category: "monthly",
     image: "images/poto-210.jpg",
     frequency: "44100 Hz",
@@ -980,6 +1006,8 @@ const albums = [
   {
     id: 10000000000059,
     title: "RAIZHELL - KRUSH TO KILL (SPED UP)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDzceGD3ErESKn3egxo_x5QAU3QD50GKtILhcJM_godaug?e=BFSg7z&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDzceGD3ErESKn3egxo_x5QAU3QD50GKtILhcJM_godaug?e=BFSg7z&download=1",
     category: "monthly",
     image: "images/poto-209.jpg",
     frequency: "44100 Hz",
@@ -993,6 +1021,8 @@ const albums = [
   {
     id: 10000000000060,
     title: "My Oh My (BLVCK COBRV, B Martin, Capri Everitt, Slap Mage Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCL7xNI5oPaSYS6BtX7HPOQARQnysqRQNDi7AEwFtubgOo?e=IteZrq&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCL7xNI5oPaSYS6BtX7HPOQARQnysqRQNDi7AEwFtubgOo?e=IteZrq&download=1",
     category: "monthly",
     image: "images/poto-208.jpg",
     frequency: "44100 Hz",
@@ -1006,6 +1036,8 @@ const albums = [
   {
     id: 10000000000061,
     title: "6YNTHMANE, LXGHTXNG - FINA LANA",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB4vLXtoEU0Ronb-o77KfRpAUYMjpGbZr-ACnFG9LhYEKo?e=rn0qQI&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB4vLXtoEU0Ronb-o77KfRpAUYMjpGbZr-ACnFG9LhYEKo?e=rn0qQI&download=1",
     category: "monthly",
     image: "images/poto-207.jpg",
     frequency: "44100 Hz",
@@ -1019,6 +1051,8 @@ const albums = [
   {
     id: 10000000000062,
     title: "STEREO LOVE FUNK",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB7JZVn6uRITboe3Em05ylUATHQKTesJQd0a7fYAOeZ0vM?e=qdVh4Q&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB7JZVn6uRITboe3Em05ylUATHQKTesJQd0a7fYAOeZ0vM?e=qdVh4Q&download=1",
     category: "monthly",
     image: "images/poto-206.jpg",
     frequency: "44100 Hz",
@@ -1032,6 +1066,8 @@ const albums = [
   {
     id: 10000000000063,
     title: "ODNOGO ULTRAFUNK - Tatiana Kurtukova (Jerber lazaro Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCfBP97uf8ETKMBrSNCXdIdAcYlWcsmrBSreFvFt4YFEdo?e=HSnaoR&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCfBP97uf8ETKMBrSNCXdIdAcYlWcsmrBSreFvFt4YFEdo?e=HSnaoR&download=1",
     category: "monthly",
     image: "images/poto-205.jpg",
     frequency: "44100 Hz",
@@ -1045,6 +1081,8 @@ const albums = [
   {
     id: 10000000000064,
     title: "FUNK MI CAMINO",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBrLEgc1mYiS4bT1X_VaXDZATta-Em59v6iN5HPqLtlZZ4?e=daXbhR&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBrLEgc1mYiS4bT1X_VaXDZATta-Em59v6iN5HPqLtlZZ4?e=daXbhR&download=1",
     category: "monthly",
     image: "images/poto-204.jpg",
     frequency: "44100 Hz",
@@ -1058,6 +1096,8 @@ const albums = [
   {
     id: 10000000000065,
     title: "Ariis, Yb Wasg'ood - LUNA BALA (Slowed)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD_-RW-7nHoRqqNiUcPBDnaAZ0yngpduegejM2XDGY47lg?e=6Oyg90&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD_-RW-7nHoRqqNiUcPBDnaAZ0yngpduegejM2XDGY47lg?e=6Oyg90&download=1",
     category: "monthly",
     image: "images/poto-203.jpg",
     frequency: "44100 Hz",
@@ -1071,6 +1111,8 @@ const albums = [
   {
     id: 10000000000066,
     title: "LOS VOLTAJE",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBNzgr4uNsRSIenag01IeFDAQstPdpa8pmYIhizddIaGfA?e=0yynuf&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBNzgr4uNsRSIenag01IeFDAQstPdpa8pmYIhizddIaGfA?e=0yynuf&download=1",
     category: "monthly",
     image: "images/poto-202.jpg",
     frequency: "44100 Hz",
@@ -1084,6 +1126,8 @@ const albums = [
   {
     id: 10000000000067,
     title: "Elley Duhé - MONEY ON THE DASH (97Kickstvr Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC3Z994vj3FSIEV2AhsxbxyAeMpnLv7PXuaA6Huip0wCRA?e=URDZuc&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC3Z994vj3FSIEV2AhsxbxyAeMpnLv7PXuaA6Huip0wCRA?e=URDZuc&download=1",
     category: "monthly",
     image: "images/poto-201.jpg",
     frequency: "44100 Hz",
@@ -1097,6 +1141,8 @@ const albums = [
   {
     id: 10000000000068,
     title: "DEVI - My Feeling",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDGMxHN5OoeS72PPKeG_msKAZLL5rZ8nWcVV_F2UDuUKWQ?e=YLw2wL&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDGMxHN5OoeS72PPKeG_msKAZLL5rZ8nWcVV_F2UDuUKWQ?e=YLw2wL&download=1",
     category: "monthly",
     image: "images/poto-200.jpg",
     frequency: "44100 Hz",
@@ -1110,6 +1156,8 @@ const albums = [
   {
     id: 10000000000069,
     title: "Where Are You Now (The FifthGuys, DiFi, CASSIE Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAPR1rVSO2_SbTZEKKfVStPAYW_9uN4NfEtTsy167b7ufU?e=mCGjz3&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAPR1rVSO2_SbTZEKKfVStPAYW_9uN4NfEtTsy167b7ufU?e=mCGjz3&download=1",
     category: "monthly",
     image: "images/poto-170.jpg",
     frequency: "44100 Hz",
@@ -1123,6 +1171,8 @@ const albums = [
   {
     id: 10000000000070,
     title: "DERNIERE DANCE FUNK",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC_yLRdM5fOTqz1gP7Har5cAZEFl4Wrz_rCDw8rRLTI1Mg?e=VsqFE9&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQC_yLRdM5fOTqz1gP7Har5cAZEFl4Wrz_rCDw8rRLTI1Mg?e=VsqFE9&download=1",
     category: "monthly",
     image: "images/poto-199.jpg",
     frequency: "44100 Hz",
@@ -1136,6 +1186,8 @@ const albums = [
   {
     id: 10000000000071,
     title: "Matushka Ultrafunk",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCo4EbfMpX0Q5XlQKI3E6BPAUidQxesrtXv2ACV6sCMkrI?e=0MnobI&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCo4EbfMpX0Q5XlQKI3E6BPAUidQxesrtXv2ACV6sCMkrI?e=0MnobI&download=1",
     category: "monthly",
     image: "images/poto-198.jpg",
     frequency: "44100 Hz",
@@ -1149,6 +1201,8 @@ const albums = [
   {
     id: 10000000000072,
     title: "Martin Garrix - Animals",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDn16ltPX-eRpl8FysO039sAcAyofsCUaWGvzZaOgqsJyw?e=lmvhqf&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDn16ltPX-eRpl8FysO039sAcAyofsCUaWGvzZaOgqsJyw?e=lmvhqf&download=1",
     category: "monthly",
     image: "images/poto-197.jpg",
     frequency: "44100 Hz",
@@ -1162,6 +1216,8 @@ const albums = [
   {
     id: 10000000000073,
     title: "BRAVO FUNK",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQANkyQUfTS4TKTT4lN4mLn5AeppE8xCeHgjAHaXV4bTN7A?e=GoxiRR&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQANkyQUfTS4TKTT4lN4mLn5AeppE8xCeHgjAHaXV4bTN7A?e=GoxiRR&download=1",
     category: "monthly",
     image: "images/poto-196.jpg",
     frequency: "44100 Hz",
@@ -1175,6 +1231,8 @@ const albums = [
   {
     id: 10000000000074,
     title: "Caster - Madness Calls (feat. Diandra Faye)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV6AEAAAAAAcQ5RzcBOIrPVyWRP84iV18?e=pT2FT1&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV6AEAAAAAAcQ5RzcBOIrPVyWRP84iV18?e=pT2FT1&download=1",
     category: "monthly",
     image: "images/poto-59.jpg",
     frequency: "44100 Hz",
@@ -1188,6 +1246,8 @@ const albums = [
   {
     id: 10000000000075,
     title: "Archangel",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBTe_yDT7OIRreYufFCiPxOATmQiCd6MNT0zmQSQmRMTvY?e=ODnat9&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBTe_yDT7OIRreYufFCiPxOATmQiCd6MNT0zmQSQmRMTvY?e=ODnat9&download=1",
     category: "monthly",
     image: "images/poto-194.jpg",
     frequency: "44100 Hz",
@@ -1201,6 +1261,8 @@ const albums = [
   {
     id: 10000000000076,
     title: "2025 NEW YEAR FESTIVAL CELEBRATION DJ PARTY",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAAlVuFGElES5mwzC2apWZ7AZsdwzGUSgwkF437cqhErY4?e=d6c9GN&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAAlVuFGElES5mwzC2apWZ7AZsdwzGUSgwkF437cqhErY4?e=d6c9GN&download=1",
     category: "celebration",
     image: "images/poto-195.jpg",
     frequency: "44100 Hz",
@@ -1214,6 +1276,8 @@ const albums = [
   {
     id: 10000000000078,
     title: "ADVPT - Control Theory",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAQ2gAaUPYlR6bIdCThMEmpAb_aIeN-VHedfLdugjbNb9w?e=DZK8bU&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAQ2gAaUPYlR6bIdCThMEmpAb_aIeN-VHedfLdugjbNb9w?e=DZK8bU&download=1",
     category: "monthly",
     image: "images/poto-193.jpg",
     frequency: "44100 Hz",
@@ -1227,6 +1291,8 @@ const albums = [
   {
     id: 10000000000079,
     title: "Eternxlkz - GURU Sped Up",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAQDiV-WgsSQrZg8ZJ8ERkTAeHNveiIJA-P5ozOhQKRoa0?e=BCvOLm&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAQDiV-WgsSQrZg8ZJ8ERkTAeHNveiIJA-P5ozOhQKRoa0?e=BCvOLm&download=1",
     category: "monthly",
     image: "images/poto-192.jpg",
     frequency: "44100 Hz",
@@ -1240,6 +1306,8 @@ const albums = [
   {
     id: 10000000000080,
     title: "PSY-TRANCE ◉ Billie Eilish, Khalid - lovely (Meis & Outcast Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDMWVpmdGK1S7TRaGIYj6_DARaDAbF9hFSnYzYn9wrYB44?e=d2bcVY&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDMWVpmdGK1S7TRaGIYj6_DARaDAbF9hFSnYzYn9wrYB44?e=d2bcVY&download=1",
     category: "monthly",
     image: "images/poto-191.jpg",
     frequency: "44100 Hz",
@@ -1253,6 +1321,8 @@ const albums = [
   {
     id: 10000000000081,
     title: "Cassö x RAYE x D-Block Europe - Prada",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCuYpKT9T7kRa-6SPovIrNTAabHSGJF7lcAPZRMACK70J0?e=TuD6tC&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCuYpKT9T7kRa-6SPovIrNTAabHSGJF7lcAPZRMACK70J0?e=TuD6tC&download=1",
     category: "monthly",
     image: "images/poto-116.jpg",
     frequency: "44100 Hz",
@@ -1266,6 +1336,8 @@ const albums = [
   {
     id: 10000000000082,
     title: "Billie Eilish, Khalid - Lovely (Ikerfoxx Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBIHqUfX37pQrYEkYNqwrsPAQfRUllPkIo2tZYnhC5VbEk?e=hogX6W&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBIHqUfX37pQrYEkYNqwrsPAQfRUllPkIo2tZYnhC5VbEk?e=hogX6W&download=1",
     category: "monthly",
     image: "images/poto-190.jpg",
     frequency: "44100 Hz",
@@ -1279,6 +1351,8 @@ const albums = [
   {
     id: 10000000000083,
     title: "Billie Eilish, Khalid - Lovely",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB89giONmVjTJIqSFy0-F62AWHi_ojyEBskXiw1I8koQSg?e=GmaRyt&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQB89giONmVjTJIqSFy0-F62AWHi_ojyEBskXiw1I8koQSg?e=GmaRyt&download=1",
     category: "monthly",
     image: "images/poto-188.jpg",
     frequency: "44100 Hz",
@@ -1292,6 +1366,8 @@ const albums = [
   {
     id: 10000000000084,
     title: "Beachcrimes - Oh Na Na feat. Tia Tia",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD_mtiG1dRrQ4LMr9tbdc6xAV0r-A-qAukkA0eYImHDlTg?e=iziGzj&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQD_mtiG1dRrQ4LMr9tbdc6xAV0r-A-qAukkA0eYImHDlTg?e=iziGzj&download=1",
     category: "monthly",
     image: "images/poto-189.jpg",
     frequency: "44100 Hz",
@@ -1305,6 +1381,8 @@ const albums = [
   {
     id: 10000000000085,
     title: "Beachcrimes - Let's Play House ft. Tia Tia",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDERRbph3gZQqMNrRL20kPsAXJ2u53vE-8tmY1c2LLOLWA?e=SPZIyl&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDERRbph3gZQqMNrRL20kPsAXJ2u53vE-8tmY1c2LLOLWA?e=SPZIyl&download=1",
     category: "monthly",
     image: "images/poto-187.jpg",
     frequency: "44100 Hz",
@@ -1318,6 +1396,8 @@ const albums = [
   {
     id: 10000000000086,
     title: "Castle In The Snow (Twin, Polly Belycee Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDl2i2AiEtuQ5_U01KB6KsTAboA9bDXamSoCX8OKRA5rMY?e=G4vRbq&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDl2i2AiEtuQ5_U01KB6KsTAboA9bDXamSoCX8OKRA5rMY?e=G4vRbq&download=1",
     category: "monthly",
     image: "images/poto-57.jpg",
     frequency: "44100 Hz",
@@ -1331,6 +1411,8 @@ const albums = [
   {
     id: 10000000000087,
     title: "THIRST - AIWA (8D ANIIMS x ANIIMS STUDIO REMIX)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBHAyI7o7FKTLflfTYbf_j6ARNH2tgK9r5x0tqSNhjyRpE?e=TwYsup&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBHAyI7o7FKTLflfTYbf_j6ARNH2tgK9r5x0tqSNhjyRpE?e=TwYsup&download=1",
     category: "monthly",
     image: "images/poto-186.jpg",
     frequency: "44100 Hz",
@@ -1344,6 +1426,8 @@ const albums = [
   {
     id: 10000000000088,
     title: "Rockabye (GonSu Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDHJeeeFffdSp0Z181oSCt1AbLTz5AQKViNV4IcvasRk1c?e=zkVeBb&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDHJeeeFffdSp0Z181oSCt1AbLTz5AQKViNV4IcvasRk1c?e=zkVeBb&download=1",
     category: "monthly",
     image: "images/poto-185.jpg",
     frequency: "44100 Hz",
@@ -1357,6 +1441,8 @@ const albums = [
   {
     id: 10000000000089,
     title: "Look Back At It (G-POL, Junior Charles Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAWMlfNsf26SK3Mre3EMWo_Aa7scbImumPlJyLqMLdZ_W0?e=8I0tNe&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAWMlfNsf26SK3Mre3EMWo_Aa7scbImumPlJyLqMLdZ_W0?e=8I0tNe&download=1",
     category: "monthly",
     image: "images/poto-183.jpg",
     frequency: "44100 Hz",
@@ -1370,6 +1456,8 @@ const albums = [
   {
     id: 10000000000090,
     title: "2024 HAUNTED HIT 10",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "celebration",
     image: "images/poto-184.jpg",
     frequency: "44100 Hz",
@@ -1383,6 +1471,8 @@ const albums = [
   {
     id: 10000000000091,
     title: "Eternxlkz - BRODYAGA FUNK",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-182.jpg",
     frequency: "44100 Hz",
