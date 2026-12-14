@@ -1641,7 +1641,7 @@ const albums = [
 
   {
     id: 10000000000104,
-    title: "Whoopty (The FifthGuys & PACANI & Flyn Stoned Cover) [8D ANIIMS]",
+    title: "Whoopty (The FifthGuys & PACANI & Flyn Stoned Cover)",
     category: "monthly",
     image: "images/poto-171.jpg",
     frequency: "44100 Hz",
