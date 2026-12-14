@@ -1456,8 +1456,8 @@ const albums = [
   {
     id: 10000000000090,
     title: "2024 HAUNTED HIT 10",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAey7sNV_pMQpC5nzho3ZwHAZ886iM--bc_zwNgNATcmPE?e=JTVYZU&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAey7sNV_pMQpC5nzho3ZwHAZ886iM--bc_zwNgNATcmPE?e=JTVYZU&download=1",
     category: "celebration",
     image: "images/poto-184.jpg",
     frequency: "44100 Hz",
@@ -1471,8 +1471,8 @@ const albums = [
   {
     id: 10000000000091,
     title: "Eternxlkz - BRODYAGA FUNK",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCsFl0GdzCtTKPZJoVHkQPkATG90XMc-rHMwuX7QbAOfGg?e=ViSIUo&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCsFl0GdzCtTKPZJoVHkQPkATG90XMc-rHMwuX7QbAOfGg?e=ViSIUo&download=1",
     category: "monthly",
     image: "images/poto-182.jpg",
     frequency: "44100 Hz",
@@ -1486,6 +1486,8 @@ const albums = [
   {
     id: 10000000000092,
     title: "Rameses B _ Veela - Never Knew Me",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAZpiDO4s1wQ7MEw9Y2RiLLAXdXZFeqPNkV5BWr_V_u8q0?e=LQLwf5&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAZpiDO4s1wQ7MEw9Y2RiLLAXdXZFeqPNkV5BWr_V_u8q0?e=LQLwf5&download=1",
     category: "monthly",
     image: "images/poto-181.jpg",
     frequency: "44100 Hz",
@@ -1499,6 +1501,8 @@ const albums = [
   {
     id: 10000000000093,
     title: "Coopex, R3YAN _ Medusa - The Way",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCsZ6TqvZNvQaCr_c3j4qhlAbHsMUHv4h2tLITpmbiEtzc?e=UAf2le&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQCsZ6TqvZNvQaCr_c3j4qhlAbHsMUHv4h2tLITpmbiEtzc?e=UAf2le&download=1",
     category: "monthly",
     image: "images/poto-180.jpg",
     frequency: "44100 Hz",
@@ -1512,6 +1516,8 @@ const albums = [
   {
     id: 10000000000094,
     title: "F.O.O.L & THIRST - Motor",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAvi0duSrMVR7mBS_SUnrFIAWO0h26C1m1BnmA4-DCR1LA?e=SMVP6J&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAvi0duSrMVR7mBS_SUnrFIAWO0h26C1m1BnmA4-DCR1LA?e=SMVP6J&download=1",
     category: "monthly",
     image: "images/poto-49.jpg",
     frequency: "44100 Hz",
@@ -1525,6 +1531,8 @@ const albums = [
   {
     id: 10000000000095,
     title: "Eternxlkz - DRESS",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBf8is9tKs9QIgA_cjfm6wCAc2hnfmqnbQsViuVoxzzI4o?e=5COf9L&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBf8is9tKs9QIgA_cjfm6wCAc2hnfmqnbQsViuVoxzzI4o?e=5COf9L&download=1",
     category: "monthly",
     image: "images/poto-178.jpg",
     frequency: "44100 Hz",
@@ -1538,6 +1546,8 @@ const albums = [
   {
     id: 10000000000096,
     title: "8D ANIIMS Second Year Celebration Party",
+    audioURL: "https://1drv.ms/u/c/d80e9ba2f538760b/IQALdjj1opsOIIDYzAYAAAAAAWkq0UUnDVxdIqtx-oHoBMU?e=BuwHOx&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/d80e9ba2f538760b/IQALdjj1opsOIIDYzAYAAAAAAWkq0UUnDVxdIqtx-oHoBMU?e=BuwHOx&download=1",
     category: "celebration",
     image: "images/poto-179.jpg",
     frequency: "44100 Hz",
@@ -1551,6 +1561,8 @@ const albums = [
   {
     id: 10000000000097,
     title: "Rameses B - Like Rain",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDxfqFeBY4ZTIg1d-cqvI5yAbj5zEo57Fci2So_5q0Ojl0?e=aBN1G0&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDxfqFeBY4ZTIg1d-cqvI5yAbj5zEo57Fci2So_5q0Ojl0?e=aBN1G0&download=1",
     category: "monthly",
     image: "images/poto-177.jpg",
     frequency: "44100 Hz",
@@ -1564,6 +1576,8 @@ const albums = [
   {
     id: 10000000000098,
     title: "Dr. Dre - The Next Episode (VOLB3X Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVvwIAAAAAAbxZrZGJJYvMOH28lg4do3M?e=UIJ5Zq&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVvwIAAAAAAbxZrZGJJYvMOH28lg4do3M?e=UIJ5Zq&download=1",
     category: "monthly",
     image: "images/poto-176.jpg",
     frequency: "44100 Hz",
@@ -1577,6 +1591,8 @@ const albums = [
   {
     id: 10000000000099,
     title: "Far East Movement - Like A G6 (Scott Rill Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVvgIAAAAAAVtYhVlbHFvQpBu5C_ZduOc?e=RbjOE4&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVvgIAAAAAAVtYhVlbHFvQpBu5C_ZduOc?e=RbjOE4&download=1",
     category: "monthly",
     image: "images/poto-175.jpg",
     frequency: "44100 Hz",
@@ -1590,6 +1606,8 @@ const albums = [
   {
     id: 10000000000100,
     title: "Dr. Dre - Still D.R.E. ft. Snoop Dogg (Bruno Be & Lazy Bear Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVvQIAAAAAASENkyjWuHilgRgaRzwf4VE?e=ZVfwAZ&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVvQIAAAAAASENkyjWuHilgRgaRzwf4VE?e=ZVfwAZ&download=1",
     category: "monthly",
     image: "images/poto-174.jpg",
     frequency: "44100 Hz",
@@ -1603,6 +1621,8 @@ const albums = [
   {
     id: 10000000000101,
     title: "Yusuf Alev - Yoros",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVqAIAAAAAAa5nwjgYAnI1eocYSLv_Px8?e=MXBEuI&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVqAIAAAAAAa5nwjgYAnI1eocYSLv_Px8?e=MXBEuI&download=1",
     category: "monthly",
     image: "images/poto-173.jpg",
     frequency: "44100 Hz",
@@ -1616,6 +1636,8 @@ const albums = [
   {
     id: 10000000000102,
     title: "Bellyache (Dream Chaos, Veronica Bravo  Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBaztQY8MCLQbZ4p1DvxjX1AUE_avOZ5rOCPy2louYe8TY?e=Gqihu2&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBaztQY8MCLQbZ4p1DvxjX1AUE_avOZ5rOCPy2louYe8TY?e=Gqihu2&download=1",
     category: "monthly",
     image: "images/poto-53.jpg",
     frequency: "44100 Hz",
@@ -1629,6 +1651,8 @@ const albums = [
   {
     id: 10000000000103,
     title: "Y-RED - Voices",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVpwIAAAAAAS4_g-UK2OWxBVEBja4TcJY?e=qj6Kn2&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVpwIAAAAAAS4_g-UK2OWxBVEBja4TcJY?e=qj6Kn2&download=1",
     category: "monthly",
     image: "images/poto-172.jpg",
     frequency: "44100 Hz",
@@ -1642,6 +1666,8 @@ const albums = [
   {
     id: 10000000000104,
     title: "Whoopty (The FifthGuys & PACANI & Flyn Stoned Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVpQIAAAAAAeHlOfk8aZD8BP55FJeHOpM?e=QAWW6O&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVpQIAAAAAAeHlOfk8aZD8BP55FJeHOpM?e=QAWW6O&download=1",
     category: "monthly",
     image: "images/poto-171.jpg",
     frequency: "44100 Hz",
@@ -1655,6 +1681,8 @@ const albums = [
   {
     id: 10000000000105,
     title: "Tim Schou - Where You Are",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVogIAAAAAAcH1mV-tDmohtbzddRceg9M?e=49wgz8&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVogIAAAAAAcH1mV-tDmohtbzddRceg9M?e=49wgz8&download=1",
     category: "monthly",
     image: "images/poto-169.jpg",
     frequency: "44100 Hz",
@@ -1668,6 +1696,8 @@ const albums = [
   {
     id: 10000000000106,
     title: "All The Way Up (Edgar Willow, Peter Piffen Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBZKKkmOJ3gS4oaxWgfZTduAT27EyPjLdDg1yFNAj0LPsg?e=CoUbcl&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBZKKkmOJ3gS4oaxWgfZTduAT27EyPjLdDg1yFNAj0LPsg?e=CoUbcl&download=1",
     category: "monthly",
     image: "images/poto-110.jpg",
     frequency: "44100 Hz",
@@ -1681,6 +1711,8 @@ const albums = [
   {
     id: 10000000000107,
     title: "Thunder (Goodscandal  Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVoAIAAAAAAW_VFZMqPtHAy5ufRcBScHY?e=oNBGoL&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVoAIAAAAAAW_VFZMqPtHAy5ufRcBScHY?e=oNBGoL&download=1",
     category: "monthly",
     image: "images/poto-168.jpg",
     frequency: "44100 Hz",
@@ -1694,6 +1726,8 @@ const albums = [
   {
     id: 10000000000108,
     title: "S E N S E - Moved On - Kristen Stewart",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVngIAAAAAAR5rnBZ2RsaIiYYnAq-TcEw?e=nxQ6di&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVngIAAAAAAR5rnBZ2RsaIiYYnAq-TcEw?e=nxQ6di&download=11",
     category: "monthly",
     image: "images/poto-167.jpg",
     frequency: "44100 Hz",
@@ -1707,6 +1741,8 @@ const albums = [
   {
     id: 10000000000109,
     title: "Rockstar (remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVnAIAAAAAATQymD7fxVGa2wRwFaLWbws?e=Pk4tKf&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVnAIAAAAAATQymD7fxVGa2wRwFaLWbws?e=Pk4tKf&download=1",
     category: "monthly",
     image: "images/poto-166.jpg",
     frequency: "44100 Hz",
@@ -1720,6 +1756,8 @@ const albums = [
   {
     id: 10000000000110,
     title: "Robinson & Jason Derulo - Ayo Girl (Fayahh Beat) ft. Rema",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVmAIAAAAAAcQC9iBHsMRSZyHZ9jQAD1M?e=SZ63a5&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVmAIAAAAAAcQC9iBHsMRSZyHZ9jQAD1M?e=SZ63a5&download=1",
     category: "monthly",
     image: "images/poto-165.jpg",
     frequency: "44100 Hz",
@@ -1733,6 +1771,8 @@ const albums = [
   {
     id: 10000000000111,
     title: "Ridin‘ (EQRIC, PHARAØH, Peter Piffen Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVlQIAAAAAAfyd-cmfkxt8iEKWDOpoS2Q?e=GtB08l&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVlQIAAAAAAfyd-cmfkxt8iEKWDOpoS2Q?e=GtB08l&download=1",
     category: "monthly",
     image: "images/poto-164.jpg",
     frequency: "44100 Hz",
@@ -1746,8 +1786,10 @@ const albums = [
   {
     id: 10000000000112,
     title: "DIOR - Положение Polozhenie (T3NZU Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVuQIAAAAAAdNGqoaArtkwUtYABjl0Yrw?e=BecMgB&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVuQIAAAAAAdNGqoaArtkwUtYABjl0Yrw?e=BecMgB&download=1",
     category: "monthly",
-    image: "images/poto-165.jpg",
+    image: "images/poto-163.jpg",
     frequency: "44100 Hz",
     bitrate: "192 kbit/s",
     size: 3.72,
@@ -1759,6 +1801,8 @@ const albums = [
   {
     id: 10000000000113,
     title: "Alexandra Stan - Mr. Saxobeat (AIZZO Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVjQIAAAAAAWbMH9T3fX6urIuNTqKcAsQ?e=hP5Ulz&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVjQIAAAAAAWbMH9T3fX6urIuNTqKcAsQ?e=hP5Ulz&download=1",
     category: "monthly",
     image: "images/poto-162.jpg",
     frequency: "44100 Hz",
@@ -1772,6 +1816,8 @@ const albums = [
   {
     id: 10000000000114,
     title: "R3HAB x A Touch Of Class - All Around The World (La La La)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVhgIAAAAAAZ74bk3n2UBRSshLAuaFA6g?e=NPcP9K&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVhgIAAAAAAZ74bk3n2UBRSshLAuaFA6g?e=NPcP9K&download=1",
     category: "monthly",
     image: "images/poto-161.jpg",
     frequency: "44100 Hz",
@@ -1785,6 +1831,8 @@ const albums = [
   {
     id: 10000000000115,
     title: "Pitch Bend - Boombaya (PhaZed Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVhwIAAAAAAafhLHrLNqe04TwcGOlOLe4?e=qd2qki&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVhwIAAAAAAafhLHrLNqe04TwcGOlOLe4?e=qd2qki&download=1",
     category: "monthly",
     image: "images/poto-160.jpg",
     frequency: "44100 Hz",
@@ -1798,6 +1846,8 @@ const albums = [
   {
     id: 10000000000116,
     title: "Pitbull, Jennifer Lopez - Sexy Body",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVhQIAAAAAAWoGD_PL0aEs9TVRaGqtbFI?e=I5fIMy&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVhQIAAAAAAWoGD_PL0aEs9TVRaGqtbFI?e=I5fIMy&download=1",
     category: "monthly",
     image: "images/poto-159.jpg",
     frequency: "44100 Hz",
@@ -1811,6 +1861,8 @@ const albums = [
   {
     id: 10000000000117,
     title: "Pitbull - Rain Over Me ft. Marc Anthony (Mäuri BOOTLEG Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVgwIAAAAAAXDT73JkoHa4qBFqN6OLBIU?e=oZgnD8&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVgwIAAAAAAXDT73JkoHa4qBFqN6OLBIU?e=oZgnD8&download=1",
     category: "monthly",
     image: "images/poto-158.jpg",
     frequency: "44100 Hz",
@@ -1824,6 +1876,8 @@ const albums = [
   {
     id: 10000000000118,
     title: "Oxlo - Your Love",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVgQIAAAAAAebe6BGfMz21msMiQojk5jk?e=vxdnVH&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVgQIAAAAAAebe6BGfMz21msMiQojk5jk?e=vxdnVH&download=1",
     category: "monthly",
     image: "images/poto-157.jpg",
     frequency: "44100 Hz",
@@ -1837,6 +1891,8 @@ const albums = [
   {
     id: 10000000000119,
     title: "OBS - Dirt Road (feat. Mika Setzer)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVfwIAAAAAAUq60Of9U-2BuTeuFiulyvc?e=Q4bMrK&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVfwIAAAAAAUq60Of9U-2BuTeuFiulyvc?e=Q4bMrK&download=1",
     category: "monthly",
     image: "images/poto-156.jpg",
     frequency: "44100 Hz",
@@ -1850,6 +1906,8 @@ const albums = [
   {
     id: 10000000000120,
     title: "Numb - Arc North, Aaron Richards, New Beat Order & Cour",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVewIAAAAAAdOvIe8K_YDbBv9ySHnP4IM?e=nLwNVa",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVewIAAAAAAdOvIe8K_YDbBv9ySHnP4IM?e=nLwNVa",
     category: "monthly",
     image: "images/poto-155.jpg",
     frequency: "44100 Hz",
@@ -1863,6 +1921,8 @@ const albums = [
   {
     id: 10000000000121,
     title: "Night Lovell - Dark Light (Beatshoundz & VOLB3X Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVeAIAAAAAAZaVEQGWJgJ1yX5axRA4qAQ?e=uyimIE&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVeAIAAAAAAZaVEQGWJgJ1yX5axRA4qAQ?e=uyimIE&download=1",
     category: "monthly",
     image: "images/poto-154.jpg",
     frequency: "44100 Hz",
@@ -1876,6 +1936,8 @@ const albums = [
   {
     id: 10000000000122,
     title: "New Rules (EQRIC, PHARAØH, Whoopa Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVbwIAAAAAAbql-Zp8TPeetxEQp0Siwag?e=8lMgeE&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVbwIAAAAAAbql-Zp8TPeetxEQp0Siwag?e=8lMgeE&download=1",
     category: "monthly",
     image: "images/poto-153.jpg",
     frequency: "44100 Hz",
@@ -1889,6 +1951,8 @@ const albums = [
   {
     id: 10000000000123,
     title: "Middle Of The Night (Veronica Bravo, Cour, PACANI Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVaQIAAAAAAW0f9UpA0teNKQtKpKOO45A?e=g6E6lZ&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVaQIAAAAAAW0f9UpA0teNKQtKpKOO45A?e=g6E6lZ&download=1",
     category: "monthly",
     image: "images/poto-152.jpg",
     frequency: "44100 Hz",
@@ -1902,6 +1966,8 @@ const albums = [
   {
     id: 10000000000124,
     title: "Marin Hoxha VS Vinsmoker - Night Drift",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVZgIAAAAAAZv8eMlEbOlEMshjMz6p0Ww?e=WHcYnO&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVZgIAAAAAAZv8eMlEbOlEMshjMz6p0Ww?e=WHcYnO&download=1",
     category: "monthly",
     image: "images/poto-151.jpg",
     frequency: "44100 Hz",
@@ -1915,6 +1981,8 @@ const albums = [
   {
     id: 10000000000125,
     title: "NECROLX, XZEEZ, N.E.B - Strange",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVbgIAAAAAAYKyurJGpZrk-6UirUdNTSc?e=CE0M41&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVbgIAAAAAAYKyurJGpZrk-6UirUdNTSc?e=CE0M41&download=1",
     category: "monthly",
     image: "images/poto-150.jpg",
     frequency: "44100 Hz",
@@ -1928,6 +1996,8 @@ const albums = [
   {
     id: 10000000000126,
     title: "JONY - Love your voice",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVYwIAAAAAAXwZksL0W6zJFhgO4F17PuE?e=UVHpEP&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVYwIAAAAAAXwZksL0W6zJFhgO4F17PuE?e=UVHpEP&download=1",
     category: "monthly",
     image: "images/poto-149.jpg",
     frequency: "44100 Hz",
@@ -1941,6 +2011,8 @@ const albums = [
   {
     id: 10000000000127,
     title: "Willy William x Vengaboys - Boom Boom Boom Boom",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVLAIAAAAAAaSrOiF9817TSpmEPTxJlAg?e=y6hXGG&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVLAIAAAAAAaSrOiF9817TSpmEPTxJlAg?e=y6hXGG&download=1",
     category: "monthly",
     image: "images/poto-147.jpg",
     frequency: "44100 Hz",
@@ -1954,6 +2026,8 @@ const albums = [
   {
     id: 10000000000128,
     title: "VISERLE - Miracle (feat. Aneese)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV1QEAAAAAAeJWvc0l1ARp1i3lk9A6JsA?e=IehUjn&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV1QEAAAAAAeJWvc0l1ARp1i3lk9A6JsA?e=IehUjn&download=1",
     category: "monthly",
     image: "images/poto-146.jpg",
     frequency: "44100 Hz",
@@ -1967,6 +2041,8 @@ const albums = [
   {
     id: 10000000000129,
     title: "Vicetone - I'm On Fire (OUT NOW)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV0wEAAAAAAVlAUafMfdy37lmyrD59BAo?e=Yccula&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV0wEAAAAAAVlAUafMfdy37lmyrD59BAo?e=Yccula&download=1",
     category: "monthly",
     image: "images/poto-145.jpg",
     frequency: "44100 Hz",
@@ -1980,6 +2056,8 @@ const albums = [
   {
     id: 10000000000130,
     title: "twocolors x Ásdís - Gravity",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVKwIAAAAAATj4_f2_YdkI3xZAJmakLLE?e=N6Pi4O&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVKwIAAAAAATj4_f2_YdkI3xZAJmakLLE?e=N6Pi4O&download=1",
     category: "monthly",
     image: "images/poto-144.jpg",
     frequency: "44100 Hz",
@@ -1993,6 +2071,8 @@ const albums = [
   {
     id: 10000000000131,
     title: "Timothy Seals - Chasing Voids",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV1AEAAAAAAcNf-kJfsdkAMw2CM35hQQA?e=EerQhp&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV1AEAAAAAAcNf-kJfsdkAMw2CM35hQQA?e=EerQhp&download=1",
     category: "monthly",
     image: "images/poto-142.jpg",
     frequency: "44100 Hz",
@@ -2006,8 +2086,10 @@ const albums = [
   {
     id: 10000000000132,
     title: "Tate McRae - greedy",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVKAIAAAAAAYvWpankj_qzLL4yHJtTTl4?e=c8P2Eb&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVKAIAAAAAAYvWpankj_qzLL4yHJtTTl4?e=c8P2Eb&download=1",
     category: "monthly",
-    image: "images/poto-152.jpg",
+    image: "images/poto-141.jpg",
     frequency: "44100 Hz",
     bitrate: "192 kbit/s",
     size: 3.45,
@@ -2019,6 +2101,8 @@ const albums = [
   {
     id: 10000000000133,
     title: "Stonebank & EMEL - Rescue Me",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV0QEAAAAAAepkEzpbVn3_jrgThkEwgXM?e=jvPGXj&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV0QEAAAAAAepkEzpbVn3_jrgThkEwgXM?e=jvPGXj&download=1",
     category: "monthly",
     image: "images/poto-140.jpg",
     frequency: "44100 Hz",
@@ -2032,6 +2116,8 @@ const albums = [
   {
     id: 10000000000134,
     title: "Peaches (New Beat Order, Shy Dabaldy Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVGwIAAAAAAS-tOFM5vUVkmozKrDSN8yI?e=uqPfgA&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVGwIAAAAAAS-tOFM5vUVkmozKrDSN8yI?e=uqPfgA&download=1",
     category: "monthly",
     image: "images/poto-138.jpg",
     frequency: "44100 Hz",
@@ -2045,6 +2131,8 @@ const albums = [
   {
     id: 10000000000135,
     title: "ONEIL, KANVISE, Yovalia - Rampampam",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVzwEAAAAAAe-Dg2ZF8n067mdDmgvBWw0?e=PSiX2S&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVzwEAAAAAAe-Dg2ZF8n067mdDmgvBWw0?e=PSiX2S&download=1",
     category: "monthly",
     image: "images/poto-137.jpg",
     frequency: "44100 Hz",
@@ -2058,6 +2146,8 @@ const albums = [
   {
     id: 10000000000136,
     title: "Numb (Nito-Onna, Symptrom Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVHAIAAAAAATsnypcacpMJ1PHXKyoWGdc?e=uHXfpe&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVHAIAAAAAATsnypcacpMJ1PHXKyoWGdc?e=uHXfpe&download=1",
     category: "monthly",
     image: "images/poto-136.jpg",
     frequency: "44100 Hz",
@@ -2071,6 +2161,8 @@ const albums = [
   {
     id: 10000000000137,
     title: "No Money (Nito-Onna, EMRSV Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVGQIAAAAAAXNRaC4BbyTBeMJiYmgUJ5E?e=hX52QR&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVGQIAAAAAAXNRaC4BbyTBeMJiYmgUJ5E?e=hX52QR&download=1",
     category: "monthly",
     image: "images/poto-135.jpg",
     frequency: "44100 Hz",
@@ -2084,6 +2176,8 @@ const albums = [
   {
     id: 10000000000138,
     title: "Minelli - Drinks On MI",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-134.jpg",
     frequency: "44100 Hz",
@@ -2097,6 +2191,8 @@ const albums = [
   {
     id: 10000000000139,
     title: "Mareus, VISERLE & Ioná - The Motto",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-133.jpg",
     frequency: "44100 Hz",
@@ -2110,6 +2206,8 @@ const albums = [
   {
     id: 10000000000140,
     title: "Marbow, Tomas Wolf & Aneese - My Head & My Heart",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-132.jpg",
     frequency: "44100 Hz",
@@ -2123,6 +2221,8 @@ const albums = [
   {
     id: 10000000000141,
     title: "LIZOT - On The Move (feat. PRISKA)",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-131.jpg",
     frequency: "44100 Hz",
@@ -2136,6 +2236,8 @@ const albums = [
   {
     id: 10000000000142,
     title: "KLTR - Levántate",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-130.jpg",
     frequency: "44100 Hz",
@@ -2149,6 +2251,8 @@ const albums = [
   {
     id: 10000000000143,
     title: "Kim Petras & Nicki Minaj - Alone",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-129.jpg",
     frequency: "44100 Hz",
@@ -2162,6 +2266,8 @@ const albums = [
   {
     id: 10000000000144,
     title: "JEF FOSTER X CROP KID X SVKLZ - Move",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-128.jpg",
     frequency: "44100 Hz",
@@ -2175,6 +2281,8 @@ const albums = [
   {
     id: 10000000000145,
     title: "Jax Jones, Fireboy DML - Me and My Guitar",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-127.jpg",
     frequency: "44100 Hz",
@@ -2188,6 +2296,8 @@ const albums = [
   {
     id: 10000000000146,
     title: "J Balvin, USHER, DJ Khaled - Dientes",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-126.jpg",
     frequency: "44100 Hz",
@@ -2201,6 +2311,8 @@ const albums = [
   {
     id: 10000000000147,
     title: "ISAEV & Nito-Onna - Into You",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-125.jpg",
     frequency: "44100 Hz",
@@ -2214,6 +2326,8 @@ const albums = [
   {
     id: 10000000000148,
     title: "In Da Club (New Beat Order, Ozlig, Bladez feat. Benni Hunnit Cover)",
+    audioURL: "",
+    fileDownloadURL: "",
     category: "monthly",
     image: "images/poto-124.jpg",
     frequency: "44100 Hz",
