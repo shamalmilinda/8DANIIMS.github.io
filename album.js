@@ -14,6 +14,21 @@ const CONFIG = {
 
 const albums = [
   {
+    id: 9999999999994,
+    title: "Wish You",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBunxZTNsSbTa3vQQ5mDXuMAQe9qDwCKLkLIwOhdLMTwyo?e=gnjI62&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQBunxZTNsSbTa3vQQ5mDXuMAQe9qDwCKLkLIwOhdLMTwyo?e=gnjI62&download=1",
+    category: "monthly",
+    image: "images/poto-274.jpg",
+    frequency: "44100 Hz",
+    bitrate: "192 kbit/s",
+    size: 4.31,
+    files: "02",
+    version: "0.5.3",
+    downloadURL: "https://1drv.ms/f/c/151943d63749d2ee/IgBRZj_yslVPS76TAqxrZpiUARh27JqLHbqDvuk8ZI96v48?e=ZP3LYF",
+  },
+
+  {
     id: 9999999999995,
     title: "Alok & Alan Walker - Headlights (feat. KIDDO)",
     audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAQtvhXaK-VQoYFzxWy5yAeAdieDBFh6Nr5yqLKP8kRJ9Q?e=vPNoXB&download=1",
