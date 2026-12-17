@@ -2191,8 +2191,8 @@ const albums = [
   {
     id: 10000000000138,
     title: "Minelli - Drinks On MI",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVEAIAAAAAAY_U1V5agBRbvr9fE6hjKxY?e=qXhjlU&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVEAIAAAAAAY_U1V5agBRbvr9fE6hjKxY?e=qXhjlU&download=1",
     category: "monthly",
     image: "images/poto-134.jpg",
     frequency: "44100 Hz",
@@ -2206,8 +2206,8 @@ const albums = [
   {
     id: 10000000000139,
     title: "Mareus, VISERLE & Ioná - The Motto",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVDgIAAAAAAfENH1oEr20cRzAKKA4XFpo?e=3W11Nw&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVDgIAAAAAAfENH1oEr20cRzAKKA4XFpo?e=3W11Nw&download=1",
     category: "monthly",
     image: "images/poto-133.jpg",
     frequency: "44100 Hz",
@@ -2221,8 +2221,8 @@ const albums = [
   {
     id: 10000000000140,
     title: "Marbow, Tomas Wolf & Aneese - My Head & My Heart",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVDQIAAAAAAXvT7DvrZaiGMd3IRDbq0iE?e=rRPpSw&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVDQIAAAAAAXvT7DvrZaiGMd3IRDbq0iE?e=rRPpSw&download=1",
     category: "monthly",
     image: "images/poto-132.jpg",
     frequency: "44100 Hz",
@@ -2236,8 +2236,8 @@ const albums = [
   {
     id: 10000000000141,
     title: "LIZOT - On The Move (feat. PRISKA)",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVCwIAAAAAAWaWdbb8sjEg7X1EZiQTo38?e=pLlRcU&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVCwIAAAAAAWaWdbb8sjEg7X1EZiQTo38?e=pLlRcU&download=1",
     category: "monthly",
     image: "images/poto-131.jpg",
     frequency: "44100 Hz",
@@ -2251,8 +2251,8 @@ const albums = [
   {
     id: 10000000000142,
     title: "KLTR - Levántate",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVAgIAAAAAAWN-Gjbdqf-9WJYkkwfSggA?e=6VQTMu&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVAgIAAAAAAWN-Gjbdqf-9WJYkkwfSggA?e=6VQTMu&download=1",
     category: "monthly",
     image: "images/poto-130.jpg",
     frequency: "44100 Hz",
@@ -2266,8 +2266,8 @@ const albums = [
   {
     id: 10000000000143,
     title: "Kim Petras & Nicki Minaj - Alone",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVAQIAAAAAAfHU2OTIyh-CJCmWPxxltCs?e=RKV2jE&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVAQIAAAAAAfHU2OTIyh-CJCmWPxxltCs?e=RKV2jE&download=1",
     category: "monthly",
     image: "images/poto-129.jpg",
     frequency: "44100 Hz",
@@ -2281,8 +2281,8 @@ const albums = [
   {
     id: 10000000000144,
     title: "JEF FOSTER X CROP KID X SVKLZ - Move",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVPwIAAAAAAXWPXD3yUrgd0CQJVnux9v8?e=L5IPUs&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVPwIAAAAAAXWPXD3yUrgd0CQJVnux9v8?e=L5IPUs&download=1",
     category: "monthly",
     image: "images/poto-128.jpg",
     frequency: "44100 Hz",
@@ -2296,8 +2296,8 @@ const albums = [
   {
     id: 10000000000145,
     title: "Jax Jones, Fireboy DML - Me and My Guitar",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVAAIAAAAAAfWP2QwNj6Ikanihyu8Aezw?e=Q1KXKU&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVAAIAAAAAAfWP2QwNj6Ikanihyu8Aezw?e=Q1KXKU&download=1",
     category: "monthly",
     image: "images/poto-127.jpg",
     frequency: "44100 Hz",
@@ -2311,8 +2311,8 @@ const albums = [
   {
     id: 10000000000146,
     title: "J Balvin, USHER, DJ Khaled - Dientes",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV_gEAAAAAAXvTa6mAwtbd29pdQke4fno?e=1lR4HD&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV_gEAAAAAAXvTa6mAwtbd29pdQke4fno?e=1lR4HD&download=1",
     category: "monthly",
     image: "images/poto-126.jpg",
     frequency: "44100 Hz",
@@ -2326,8 +2326,8 @@ const albums = [
   {
     id: 10000000000147,
     title: "ISAEV & Nito-Onna - Into You",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVUgIAAAAAAWkptCRLV4LmVu6Eefa3bXo?e=b8paav&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVUgIAAAAAAWkptCRLV4LmVu6Eefa3bXo?e=b8paav&download=1",
     category: "monthly",
     image: "images/poto-125.jpg",
     frequency: "44100 Hz",
@@ -2341,8 +2341,8 @@ const albums = [
   {
     id: 10000000000148,
     title: "In Da Club (New Beat Order, Ozlig, Bladez feat. Benni Hunnit Cover)",
-    audioURL: "",
-    fileDownloadURL: "",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVPAIAAAAAAapaLK3eveZaXbcvRWCM3aw?e=WyPDsK&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVPAIAAAAAAapaLK3eveZaXbcvRWCM3aw?e=WyPDsK&download=1",
     category: "monthly",
     image: "images/poto-124.jpg",
     frequency: "44100 Hz",
@@ -2356,6 +2356,8 @@ const albums = [
   {
     id: 10000000000149,
     title: "Ilkay Sencan & Olivia Addams - OMG (Oh My God)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV9QEAAAAAAVrTWLxijf1n1AATtIBVsto?e=3XZnFx&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV9QEAAAAAAVrTWLxijf1n1AATtIBVsto?e=3XZnFx&download=1",
     category: "monthly",
     image: "images/poto-123.jpg",
     frequency: "44100 Hz",
@@ -2369,6 +2371,8 @@ const albums = [
   {
     id: 10000000000150,
     title: "I’m Blue (B Martin, Capri, PACANI Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV9AEAAAAAAXEzDjI_asZVOb0VYqqP4tY?e=0MFlGm&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV9AEAAAAAAXEzDjI_asZVOb0VYqqP4tY?e=0MFlGm&download=1",
     category: "monthly",
     image: "images/poto-122.jpg",
     frequency: "44100 Hz",
@@ -2382,6 +2386,8 @@ const albums = [
   {
     id: 10000000000151,
     title: "Harddope, The Kith - Nightlight",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVTQIAAAAAAX06RaOtEk4DlR0HYqDlaXQ?e=u4VsVj&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVTQIAAAAAAX06RaOtEk4DlR0HYqDlaXQ?e=u4VsVj&download=1",
     category: "monthly",
     image: "images/poto-121.jpg",
     frequency: "44100 Hz",
@@ -2395,6 +2401,8 @@ const albums = [
   {
     id: 10000000000152,
     title: "Dua Lipa - Dance The Night",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV8gEAAAAAATjzy1uqI0dmH0j722LdAU0?e=zTlNiw&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV8gEAAAAAATjzy1uqI0dmH0j722LdAU0?e=zTlNiw&download=1",
     category: "monthly",
     image: "images/poto-120.jpg",
     frequency: "44100 Hz",
@@ -2408,6 +2416,8 @@ const albums = [
   {
     id: 10000000000153,
     title: "Davido - UNAVAILABLE ft. Musa Keys",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV8AEAAAAAAVDvDaMPJLHpKXHJe_ubEJw?e=ySDHbT&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV8AEAAAAAAVDvDaMPJLHpKXHJe_ubEJw?e=ySDHbT&download=1",
     category: "monthly",
     image: "images/poto-119.jpg",
     frequency: "44100 Hz",
@@ -2421,6 +2431,8 @@ const albums = [
   {
     id: 10000000000154,
     title: "David Guetta, Anne-Marie, Coi Leray - Baby Don’t Hurt Me",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVwgEAAAAAAcwGaLeBQ6ToMfIXAbzB290?e=tfSPI1&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVwgEAAAAAAcwGaLeBQ6ToMfIXAbzB290?e=tfSPI1&download=1",
     category: "monthly",
     image: "images/poto-118.jpg",
     frequency: "44100 Hz",
@@ -2434,6 +2446,8 @@ const albums = [
   {
     id: 10000000000155,
     title: "David Guetta & Becky Hill & Ella Henderson - Crazy What Love Can Do (A7S Remix)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVQgIAAAAAAUFw4hRkb1FShi_Rr-2ykzI?e=s8Oa1g&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVQgIAAAAAAUFw4hRkb1FShi_Rr-2ykzI?e=s8Oa1g&download=1",
     category: "monthly",
     image: "images/poto-117.jpg",
     frequency: "44100 Hz",
@@ -2447,6 +2461,8 @@ const albums = [
   {
     id: 10000000000156,
     title: "Can’t Feel My Face (IntoAlter, PACANI, DVO Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV5gEAAAAAAbY92GNYginyKNfH3CtnEdA?e=hmRRev&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV5gEAAAAAAbY92GNYginyKNfH3CtnEdA?e=hmRRev&download=1",
     category: "monthly",
     image: "images/poto-115.jpg",
     frequency: "44100 Hz",
@@ -2460,6 +2476,8 @@ const albums = [
   {
     id: 10000000000157,
     title: "BLXSTR - Paka Poka",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV5QEAAAAAAWlU8OcClRRdFhtMgrRzGhA?e=yLEbtR&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV5QEAAAAAAWlU8OcClRRdFhtMgrRzGhA?e=yLEbtR&download=1",
     category: "monthly",
     image: "images/poto-114.jpg",
     frequency: "44100 Hz",
@@ -2473,6 +2491,8 @@ const albums = [
   {
     id: 10000000000158,
     title: "Bella Poarch - Dolls",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV3AEAAAAAAYlakonewnoXj3c0fJFYkr0?e=cx8Zdf&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV3AEAAAAAAYlakonewnoXj3c0fJFYkr0?e=cx8Zdf&download=1",
     category: "monthly",
     image: "images/poto-113.jpg",
     frequency: "44100 Hz",
@@ -2486,6 +2506,8 @@ const albums = [
   {
     id: 10000000000159,
     title: "BAD NINJA - Are you Ready",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV3QEAAAAAAaFFHQLbL34B5TFCuoVUa1Q?e=Z4KZD6&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV3QEAAAAAAaFFHQLbL34B5TFCuoVUa1Q?e=Z4KZD6&download=1",
     category: "monthly",
     image: "images/poto-112.jpg",
     frequency: "44100 Hz",
@@ -2499,6 +2521,8 @@ const albums = [
   {
     id: 10000000000160,
     title: "Asketa & Natan Chaim - More",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVtgEAAAAAAUigVuQAxHWvaM8bnjrVokU?e=8sX72x&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVtgEAAAAAAUigVuQAxHWvaM8bnjrVokU?e=8sX72x&download=1",
     category: "monthly",
     image: "images/poto-111.jpg",
     frequency: "44100 Hz",
@@ -2512,6 +2536,8 @@ const albums = [
   {
     id: 10000000000161,
     title: "Alban Chela, Marin Hoxha, Veronica Bravo - Your Love",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVuAEAAAAAAcrvW86xpb0mVSl1dDXVGF4?e=5KIKnl&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVuAEAAAAAAcrvW86xpb0mVSl1dDXVGF4?e=5KIKnl&download=1",
     category: "monthly",
     image: "images/poto-109.jpg",
     frequency: "44100 Hz",
@@ -2525,6 +2551,8 @@ const albums = [
   {
     id: 10000000000162,
     title: "HVME - GOOSEBUMPS",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVTwIAAAAAAV_buDWCsTuGfqLcEB9jSMc?e=Ue1fC2&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVTwIAAAAAAV_buDWCsTuGfqLcEB9jSMc?e=Ue1fC2&download=1",
     category: "monthly",
     image: "images/poto-62.jpg",
     frequency: "44100 Hz",
@@ -2538,6 +2566,8 @@ const albums = [
   {
     id: 10000000000163,
     title: "Imagine Dragons - Bones",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV9gEAAAAAAVK5eO4ltAffLAOixwiHfrI?e=9dhfPD&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAV9gEAAAAAAVK5eO4ltAffLAOixwiHfrI?e=9dhfPD&download=1",
     category: "monthly",
     image: "images/poto-61.jpg",
     frequency: "44100 Hz",
@@ -2551,6 +2581,8 @@ const albums = [
   {
     id: 10000000000164,
     title: "Clouded - Bad Habits (feat. AMALINE)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVwQEAAAAAARRG2Gty8ORaahYywhZqf9w?e=kgPXse&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVwQEAAAAAARRG2Gty8ORaahYywhZqf9w?e=kgPXse&download=1",
     category: "monthly",
     image: "images/poto-60.jpg",
     frequency: "44100 Hz",
@@ -2564,6 +2596,8 @@ const albums = [
   {
     id: 10000000000165,
     title: "I Kissed A Girl (R3YAN & Milan Gavris Cover)",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVwwEAAAAAASvELMqcij7vYcky2S_TJ00?e=2IaoSS&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVwwEAAAAAASvELMqcij7vYcky2S_TJ00?e=2IaoSS&download=1",
     category: "monthly",
     image: "images/poto-58.jpg",
     frequency: "44100 Hz",
@@ -2577,6 +2611,8 @@ const albums = [
   {
     id: 10000000000166,
     title: "Britt Lari & Ray Le Fanue - What I Want",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAoBriakKf9Q5HvI5gC0vapASbJ8ACbRKKhHSrKIC8Max0?e=mG1fjW&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQAoBriakKf9Q5HvI5gC0vapASbJ8ACbRKKhHSrKIC8Max0?e=mG1fjW&download=1",
     category: "monthly",
     image: "images/poto-56.jpg",
     frequency: "44100 Hz",
@@ -2590,6 +2626,8 @@ const albums = [
   {
     id: 10000000000167,
     title: "RetroVision - Be With You",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVIAIAAAAAAfyEVJgGHmm_QAj1CH8FSUg?e=gqDtcW&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVIAIAAAAAAfyEVJgGHmm_QAj1CH8FSUg?e=gqDtcW&download=1",
     category: "monthly",
     image: "images/poto-54.jpg",
     frequency: "44100 Hz",
@@ -2603,6 +2641,8 @@ const albums = [
   {
     id: 10000000000168,
     title: "SOFI TUKKER - Swing",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVJgIAAAAAAXu7DKBbJV2K-USYSdsdk_M?e=bLsdkF&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVJgIAAAAAAXu7DKBbJV2K-USYSdsdk_M?e=bLsdkF&download=1",
     category: "monthly",
     image: "images/poto-52.jpg",
     frequency: "44100 Hz",
@@ -2616,6 +2656,8 @@ const albums = [
   {
     id: 10000000000169,
     title: "MOHA & MEQQ - Times",
+    audioURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVEQIAAAAAAenBH2PT40jOmp7R8OaYx5Y?e=RTtbbZ&download=1",
+    fileDownloadURL: "https://1drv.ms/u/c/151943d63749d2ee/IQDu0kk31kMZIIAVEQIAAAAAAenBH2PT40jOmp7R8OaYx5Y?e=RTtbbZ&download=1",
     category: "monthly",
     image: "images/poto-51.jpg",
     frequency: "44100 Hz",
